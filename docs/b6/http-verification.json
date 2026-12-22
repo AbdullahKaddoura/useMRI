@@ -1,0 +1,45 @@
+{
+  "case_id": "BraTS-SSA-00015-000",
+  "http_status": 201,
+  "receipt_readback": true,
+  "canonical_hash_verified": true,
+  "raw_hash_verified": true,
+  "identical_b5_mask_voxels": true,
+  "identical_b5_metrics": true,
+  "inference_seconds": 17.166133749997243,
+  "regions": {
+    "ET": {
+      "dice": 0.586104816546936,
+      "hd95_mm": 12.36931687685298,
+      "reference_voxel_count": 72784,
+      "prediction_voxel_count": 30921,
+      "reference_volume_ml": 72.784,
+      "prediction_volume_ml": 30.921,
+      "volume_error_ml": -41.863,
+      "absolute_volume_error_ml": 41.863,
+      "relative_volume_error_percent": -57.516761925697956
+    },
+    "TC": {
+      "dice": 0.9213635731484839,
+      "hd95_mm": 5.744562646538029,
+      "reference_voxel_count": 194716,
+      "prediction_voxel_count": 171997,
+      "reference_volume_ml": 194.716,
+      "prediction_volume_ml": 171.997,
+      "volume_error_ml": -22.719,
+      "absolute_volume_error_ml": 22.719,
+      "relative_volume_error_percent": -11.667762279422337
+    },
+    "WT": {
+      "dice": 0.9603722457632623,
+      "hd95_mm": 3.0,
+      "reference_voxel_count": 394409,
+      "prediction_voxel_count": 375405,
+      "reference_volume_ml": 394.409,
+      "prediction_volume_ml": 375.405,
+      "volume_error_ml": -19.004,
+      "absolute_volume_error_ml": 19.004,
+      "relative_volume_error_percent": -4.818348465679029
+    }
+  }
+}

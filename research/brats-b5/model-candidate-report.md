@@ -1,0 +1,43 @@
+# B5 candidate brain tumor models
+
+Work date: 2026-12-21, Asia/Dubai. Prepared on the actual B5 dataset/model selection date. Evidence is upstream artifact metadata and pinned source unless otherwise stated.
+
+## Recommendation
+
+Use **MIC-DKFZ/nnUNet_brats2021, default 3d_fullres fold_all** as the first challenger to the existing MONAI SegResNet checkpoint. This is a conventional U-Net, official project release, 1251 BraTS 2021 training cases, explicit nested-region output vocabulary, and only 62.75 MB for the fold_all checkpoint. It reports CV Dice 0.9123 on BraTS2021, which is not directly comparable to our external BraTS-Africa metrics. The weights and training data are CC BY-NC 4.0; compatible with the user's stated non-commercial personal research use, but retain notices/attribution and do not redistribute weights or assume eligibility for commercial deployment. Sources: [model card](https://huggingface.co/MIC-DKFZ/nnUNet_brats2021), [nnU-Net project](https://github.com/MIC-DKFZ/nnUNet), [paper](https://doi.org/10.1038/s41592-020-01008-z), [BraTS2021 benchmark](https://arxiv.org/abs/2107.02314).
+
+The 2021 release is earlier than the 2023 SSA cohort. Both datasets include adult glioma; exact patient-level training overlap remains unverified, so report this as a separate-candidate cohort comparison rather than guaranteed independent clinical validation. Do not use named BraTS 2024 Africa pretrained models on this cohort because of high overlap risk.
+
+### Frozen weights and config
+
+Repository `MIC-DKFZ/nnUNet_brats2021` revision `e150ffeed959ee95adcd8890ad3008227a5acb37`; prefix `Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/`. Provider file inventory confirmed HTTP 200, including fold_all checkpoint HEAD response 200 and content length 62,753,703 bytes. Small configuration files independently fetched and SHA-256 calculated. Weight hash is provider LFS SHA-256, verified upon actual acquisition.
+
+| Relative file | Size bytes | SHA-256 |
+|---|---:|---|
+| dataset.json | 1,759 | `b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80` |
+| plans.json | 11,595 | `2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836` |
+| fold_all/checkpoint_final.safetensors | 62,753,703 | `229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a` |
+
+[Pinned tree](https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/tree/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres) • [dataset.json](https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/resolve/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/dataset.json) • [plans.json](https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/resolve/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/plans.json).
+
+Pinned Python environment: Python 3.13, `nnunetv2==2.9.0` (tag commit `bdb4e7245912117e19597f674919ffb14b37caa3`, published PyPI wheel 0cf5fc19a535e3f1ff26dcf8a385593a748093d0f59fea25f4cf21807a6c211d), `torch==2.13.0` macOS arm64 CPython3.13 wheel available, `numpy==2.5.5`, freeze transitive dependencies. v2.9.0 uses safetensors checkpoints. Preserve all downloaded model files under scratch; no Git inclusion.
+
+### Exact procedure
+
+Case channel list must be **T1 native, T1 contrast, T2, FLAIR**, differing from the existing MONAI order. Raw outputs use `0` background, `1` whole-only edema, `2` nonenhancing core, `3` enhancing. The canonical converter remaps `1→2`, `2→1`, `3→4` so the existing evaluator receives the same vocabulary as the MONAI baseline. Retain raw label map and hash plus normalized map and hash. No annotation inputs to inference. Check 1 mm spatial geometry, matching affine and shapes, finite values, and prediction grid. Use official preprocessing/1mm spacing, masked per-channel Z-score normalization, 128³ patch, Gaussian blend, .5 tile stride; no test-time mirroring. Do not implement a new network. Use fold_all once with official predictor API. The prepared script calls `nnUNetPredictor.predict_from_files_sequential` directly, for explicit channel paths and no multiprocessing (same inference API as CLI). As equivalent reference CLI with case files named `_0000` through `_0003`:
+
+```bash
+nnUNetv2_predict_from_modelfolder -i INPUT -o OUTPUT -m MODEL_FOLDER -f all -chk checkpoint_final.safetensors --disable_tta -npp 0 -nps 0 -device mps --not_on_device
+```
+
+Apple MPS is supported by upstream, but 3-D convolution may fall back to CPU; limit memory by CPU-side accumulation and one case at a time. On this 16 GB Mac only actual smoke inference determines practicality; try CPU as a distinct declared backend if MPS fails. No claim of local timing/memory before smoke. Inputs are already skull-stripped and co-registered by the benchmark dataset. Sources: [pinned source](https://github.com/MIC-DKFZ/nnUNet/blob/bdb4e7245912117e19597f674919ffb14b37caa3/nnunetv2/inference/predict_from_raw_data.py), [upstream inference docs](https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/how-to/run-inference.md), [installation and MPS caveat](https://github.com/MIC-DKFZ/nnUNet/blob/master/documentation/getting-started/installation-and-setup.md).
+
+## Ranked alternatives
+
+1. **Recommended: official MIC-DKFZ Fold_all 3d_fullres** (above). Pretrained 2021; clear output regions, small pinned checkpoint, official CLI supports MPS and CPU.
+2. **Project MONAI Swin UNETR BraTS2021**. 62.1 M params, fold 0 internal mean Dice 0.8854, 231,022,652-byte release asset. Exact asset from [official release](https://github.com/Project-MONAI/MONAI-extra-test-data/releases/download/0.8.1/fold0_f48_ep300_4gpu_dice0_8854.zip), GitHub release API confirmed metadata (`digest` is null, local hash needs recording). [Source and model descriptions](https://github.com/Project-MONAI/research-contributions/tree/main/SwinUNETR/BRATS21) and [paper](https://arxiv.org/abs/2201.01266). 2021 data, 1251 training/219 validation annotated cases, sigmoid nested region decoding matching MONAI B4 semantics. Legacy MONAI dependency commit and 128³ window overlap .6, CUDA-based test runner; CPU/MPS port and memory would require separate verification. There is no independently verified checkpoint-specific license; project code licensing does not by itself establish permission for weight reuse. Lower priority until terms and runtime confirmed.
+3. **MedMLX Apple-native `nnunet-brats-mlx`**. Third-party MLX conversion of [BAMF Zenodo 11582627](https://zenodo.org/records/11582627), trained BraTS2021. CC BY 4.0 weight redistribution notice, no retraining, hosted 5-fold weights 616 MB, one 123,173,709-byte fold verified in metadata (fold0 SHA `2111b380b634a0709714e4cd61a283ab0726acec5554693c5dc9495f07f2727e`). [Pinned HF revision c361d42c15d4623a59b0c1090ece1c5c462fe243](https://huggingface.co/MedMLX/nnunet-brats-mlx/tree/c361d42c15d4623a59b0c1090ece1c5c462fe243), [`nnunet-mlx==0.12.0`](https://pypi.org/project/nnunet-mlx/0.12.0/), [pinned runner](https://github.com/MedMLX/nnunet-mlx/blob/v0.12.0/src/nnunet_mlx/named_models/brats.py). Runner accepts T1/T1ce/T2/FLAIR same grid, `fold=0,use_mirroring=False` for 1 fold. Published native-run receipt gives 4.7 s wall and 2.934 GB peak MLX allocation on an M1 Max 64 GB Mac for one sample (no clinical claim); runner advertises 7.5 GB peak for full four-channel workflow. **Critical ambiguity:** its `dataset.json`/runner labels declare 1=edema, 2=nonenhancing but its own native-run notes say actual observed output appears conventional BraTS 1=NCR/2=edema. That uncertainty makes it unsafe to interpret TC and ET mapping from the runner header alone. Prefer transparent official model above; resolve independently from upstream semantic training evidence before scoring candidate TC. No claims about our Mac runtime or model superiority.
+
+## Comparison protocol
+
+Freeze all eight new source case IDs before evaluation, plus existing B4 subjects solely as technical smoke/reproducibility controls. Apply candidate and baseline unchanged to exactly the same B5 cases. Record model provenance separately; reject input/geometry/label violations, count failures, and do not use reference masks in preprocessing or inference. Compare paired WT/TC/ET Dice, symmetric pooled HD95, relative/signed volume errors, per-case and distributional results; separate B4 retrospective scores from prospective B5 measurements. No tuning on evaluation subjects. Quantify 16 GB Mac inference time and peak RSS, distinguish device modes, no clinical diagnostic or broad accuracy interpretation. Additional independent cohort and negative cases needed for generalization/false-positive claims.

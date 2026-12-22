@@ -1,0 +1,741 @@
+{
+  "model": "nnunet",
+  "dataset": "BraTS-Africa (2023 SSA training-data public processed mirror)",
+  "dataset_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "selection_rule": "First eight lexicographically ordered distinct eligible case directories after excluding the three frozen B4 subjects (00002, 00007, 00008); eligibility solely requires all four MRI sequences plus segmentation and provider SHA-256 metadata. Prespecified before any B5 inference or annotation inspection.",
+  "selected": 8,
+  "scored": 8,
+  "settings": {
+    "channel_order": [
+      "t1n",
+      "t1c",
+      "t2w",
+      "t2f"
+    ],
+    "fold": "all",
+    "tile_step_size": 0.5,
+    "patch_shape": [
+      128,
+      128,
+      128
+    ],
+    "use_gaussian": true,
+    "test_time_mirroring": false,
+    "accumulation_device": "cpu",
+    "preprocessing": "official nnU-Net DefaultPreprocessor; 1mm; per-channel masked z-score",
+    "raw_labels": {
+      "0": "background",
+      "1": "whole-only/edema",
+      "2": "nonenhancing core",
+      "3": "enhancing"
+    },
+    "normalized_label_map": {
+      "0": 0,
+      "1": 2,
+      "2": 1,
+      "3": 4
+    }
+  },
+  "cases": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.850494543486757,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 52435,
+          "prediction_voxel_count": 47354,
+          "reference_volume_ml": 52.435,
+          "prediction_volume_ml": 47.354,
+          "volume_error_ml": -5.081,
+          "absolute_volume_error_ml": 5.081,
+          "relative_volume_error_percent": -9.690092495470582
+        },
+        "TC": {
+          "dice": 0.9536403676852732,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 93681,
+          "prediction_voxel_count": 96808,
+          "reference_volume_ml": 93.681,
+          "prediction_volume_ml": 96.808,
+          "volume_error_ml": 3.127,
+          "absolute_volume_error_ml": 3.127,
+          "relative_volume_error_percent": 3.3379233782730755
+        },
+        "WT": {
+          "dice": 0.961807237465252,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 163613,
+          "prediction_voxel_count": 160506,
+          "reference_volume_ml": 163.613,
+          "prediction_volume_ml": 160.506,
+          "volume_error_ml": -3.107,
+          "absolute_volume_error_ml": 3.107,
+          "relative_volume_error_percent": -1.8989933562736456
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.88309925000067,
+        "total_seconds": 26.090995082995505,
+        "peak_rss_bytes": 1045594112
+      },
+      "prediction_sha256": "6d3e8b01931b965db0d9b22abe3fcd0c4c08df463327dde26b17480a5d540ed8",
+      "reference_sha256": "e9fb787e177bd8a845cde3da0d501484b02e6ed01ce98c85005294810d82625b"
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.8071487603305785,
+          "hd95_mm": 3.1622776601683795,
+          "reference_voxel_count": 28357,
+          "prediction_voxel_count": 20043,
+          "reference_volume_ml": 28.357,
+          "prediction_volume_ml": 20.043,
+          "volume_error_ml": -8.314,
+          "absolute_volume_error_ml": 8.314,
+          "relative_volume_error_percent": -29.319039390626653
+        },
+        "TC": {
+          "dice": 0.945922229869236,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 57164,
+          "prediction_voxel_count": 59076,
+          "reference_volume_ml": 57.164,
+          "prediction_volume_ml": 59.076,
+          "volume_error_ml": 1.912,
+          "absolute_volume_error_ml": 1.912,
+          "relative_volume_error_percent": 3.3447624378979777
+        },
+        "WT": {
+          "dice": 0.978873941933145,
+          "hd95_mm": 1.4142135623730951,
+          "reference_voxel_count": 207545,
+          "prediction_voxel_count": 203464,
+          "reference_volume_ml": 207.545,
+          "prediction_volume_ml": 203.464,
+          "volume_error_ml": -4.081,
+          "absolute_volume_error_ml": 4.081,
+          "relative_volume_error_percent": -1.9663205569876412
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.52876054200169,
+        "total_seconds": 20.19442070799414,
+        "peak_rss_bytes": 1320976384
+      },
+      "prediction_sha256": "86a78940ad9f5f4a3a36e6dba8e8d88e4c6440c0b01a7d425b837f1dac446aaa",
+      "reference_sha256": "e5c75533bd3fd931e1b00b2cd201e55b800802bfa885fc29d21f790149065243"
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.7985915814985024,
+          "hd95_mm": 2.8284271247461903,
+          "reference_voxel_count": 26273,
+          "prediction_voxel_count": 17464,
+          "reference_volume_ml": 26.273,
+          "prediction_volume_ml": 17.464,
+          "volume_error_ml": -8.809,
+          "absolute_volume_error_ml": 8.809,
+          "relative_volume_error_percent": -33.52871769497202
+        },
+        "TC": {
+          "dice": 0.9469578096816296,
+          "hd95_mm": 1.7320508075688772,
+          "reference_voxel_count": 35568,
+          "prediction_voxel_count": 32623,
+          "reference_volume_ml": 35.568,
+          "prediction_volume_ml": 32.623,
+          "volume_error_ml": -2.945,
+          "absolute_volume_error_ml": 2.945,
+          "relative_volume_error_percent": -8.27991452991453
+        },
+        "WT": {
+          "dice": 0.9695457361634542,
+          "hd95_mm": 1.4142135623730951,
+          "reference_voxel_count": 149888,
+          "prediction_voxel_count": 142255,
+          "reference_volume_ml": 149.888,
+          "prediction_volume_ml": 142.255,
+          "volume_error_ml": -7.633,
+          "absolute_volume_error_ml": 7.633,
+          "relative_volume_error_percent": -5.092469043552519
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.637882292008726,
+        "total_seconds": 20.49020445800852,
+        "peak_rss_bytes": 1318780928
+      },
+      "prediction_sha256": "be7e48c495bc8ff732e9dc9b5bcec0d20cb9e9da75bf9fdf4fdf8f4f0f8b663c",
+      "reference_sha256": "63abacb58fc8c4f36254ac873b56afc1d56f341233a5340ff55a160abfa5f20b"
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.8700965076720127,
+          "hd95_mm": 2.449489742783178,
+          "reference_voxel_count": 7945,
+          "prediction_voxel_count": 6458,
+          "reference_volume_ml": 7.945,
+          "prediction_volume_ml": 6.458,
+          "volume_error_ml": -1.487,
+          "absolute_volume_error_ml": 1.487,
+          "relative_volume_error_percent": -18.716173694147262
+        },
+        "TC": {
+          "dice": 0.9108874988668298,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 10644,
+          "prediction_voxel_count": 11418,
+          "reference_volume_ml": 10.644,
+          "prediction_volume_ml": 11.418,
+          "volume_error_ml": 0.774,
+          "absolute_volume_error_ml": 0.774,
+          "relative_volume_error_percent": 7.271702367531003
+        },
+        "WT": {
+          "dice": 0.9498992049847717,
+          "hd95_mm": 2.449489742783178,
+          "reference_voxel_count": 120281,
+          "prediction_voxel_count": 108897,
+          "reference_volume_ml": 120.281,
+          "prediction_volume_ml": 108.897,
+          "volume_error_ml": -11.384,
+          "absolute_volume_error_ml": 11.384,
+          "relative_volume_error_percent": -9.464503953242824
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.998695750007755,
+        "total_seconds": 20.59157554099511,
+        "peak_rss_bytes": 1323991040
+      },
+      "prediction_sha256": "e149ce9b3b96b1f223e827b69904b964ed911c935cc6e2e23b0360fc90c6db67",
+      "reference_sha256": "4d329a3643cb87ff10b97a46f75a9e3e200ac27cba9ce02de1c810a5af4bf1dd"
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.586104816546936,
+          "hd95_mm": 12.36931687685298,
+          "reference_voxel_count": 72784,
+          "prediction_voxel_count": 30921,
+          "reference_volume_ml": 72.784,
+          "prediction_volume_ml": 30.921,
+          "volume_error_ml": -41.863,
+          "absolute_volume_error_ml": 41.863,
+          "relative_volume_error_percent": -57.516761925697956
+        },
+        "TC": {
+          "dice": 0.9213635731484839,
+          "hd95_mm": 5.744562646538029,
+          "reference_voxel_count": 194716,
+          "prediction_voxel_count": 171997,
+          "reference_volume_ml": 194.716,
+          "prediction_volume_ml": 171.997,
+          "volume_error_ml": -22.719,
+          "absolute_volume_error_ml": 22.719,
+          "relative_volume_error_percent": -11.667762279422337
+        },
+        "WT": {
+          "dice": 0.9603722457632623,
+          "hd95_mm": 3.0,
+          "reference_voxel_count": 394409,
+          "prediction_voxel_count": 375405,
+          "reference_volume_ml": 394.409,
+          "prediction_volume_ml": 375.405,
+          "volume_error_ml": -19.004,
+          "absolute_volume_error_ml": 19.004,
+          "relative_volume_error_percent": -4.818348465679029
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.432096999997157,
+        "total_seconds": 20.381475166999735,
+        "peak_rss_bytes": 1330561024
+      },
+      "prediction_sha256": "8012d51f9046faae10ff225d6550e310c650651d4db68135429350088595d95f",
+      "reference_sha256": "b87a1906425ab5cddd3194e691cdeb4db7197103b760fecee58ede9688656c59"
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.8158351835908589,
+          "hd95_mm": 4.123105625617661,
+          "reference_voxel_count": 74942,
+          "prediction_voxel_count": 57472,
+          "reference_volume_ml": 74.942,
+          "prediction_volume_ml": 57.472,
+          "volume_error_ml": -17.47,
+          "absolute_volume_error_ml": 17.47,
+          "relative_volume_error_percent": -23.311360785674253
+        },
+        "TC": {
+          "dice": 0.9372959681180311,
+          "hd95_mm": 3.3166247903554,
+          "reference_voxel_count": 189921,
+          "prediction_voxel_count": 187471,
+          "reference_volume_ml": 189.921,
+          "prediction_volume_ml": 187.471,
+          "volume_error_ml": -2.45,
+          "absolute_volume_error_ml": 2.45,
+          "relative_volume_error_percent": -1.2900100568130959
+        },
+        "WT": {
+          "dice": 0.9705600572864104,
+          "hd95_mm": 2.0,
+          "reference_voxel_count": 255772,
+          "prediction_voxel_count": 252551,
+          "reference_volume_ml": 255.772,
+          "prediction_volume_ml": 252.551,
+          "volume_error_ml": -3.221,
+          "absolute_volume_error_ml": 3.221,
+          "relative_volume_error_percent": -1.2593247110707975
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.038676958996803,
+        "total_seconds": 19.600091124986648,
+        "peak_rss_bytes": 1329627136
+      },
+      "prediction_sha256": "d93570da7387a8cccfc25d6457f20a9d1c2c9135eadea9379f81b32718705d08",
+      "reference_sha256": "2765dace86d218c64826996faf8af31102b4d774e7cfc6a5f73091127f01dbbd"
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.8657753082132315,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 19423,
+          "prediction_voxel_count": 15131,
+          "reference_volume_ml": 19.423,
+          "prediction_volume_ml": 15.131,
+          "volume_error_ml": -4.292,
+          "absolute_volume_error_ml": 4.292,
+          "relative_volume_error_percent": -22.097513257478248
+        },
+        "TC": {
+          "dice": 0.9154679408600805,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 21351,
+          "prediction_voxel_count": 18622,
+          "reference_volume_ml": 21.351,
+          "prediction_volume_ml": 18.622,
+          "volume_error_ml": -2.729,
+          "absolute_volume_error_ml": 2.729,
+          "relative_volume_error_percent": -12.781602735234884
+        },
+        "WT": {
+          "dice": 0.9066092757989885,
+          "hd95_mm": 3.4641016151377544,
+          "reference_voxel_count": 124188,
+          "prediction_voxel_count": 108137,
+          "reference_volume_ml": 124.188,
+          "prediction_volume_ml": 108.137,
+          "volume_error_ml": -16.051,
+          "absolute_volume_error_ml": 16.051,
+          "relative_volume_error_percent": -12.924759235997037
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.027466290994198,
+        "total_seconds": 19.533429625007557,
+        "peak_rss_bytes": 1319698432
+      },
+      "prediction_sha256": "d3374b931208b4f1ddec19ecfef061f1a7c8d13f38660508661c84202ad469b2",
+      "reference_sha256": "96eec2c034620ec8d6b4bae4739435cebad98818b41f3a94a70d95fcbf40d3b1"
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.7735941519990199,
+          "hd95_mm": 5.0990195135927845,
+          "reference_voxel_count": 29638,
+          "prediction_voxel_count": 19336,
+          "reference_volume_ml": 29.638,
+          "prediction_volume_ml": 19.336,
+          "volume_error_ml": -10.302,
+          "absolute_volume_error_ml": 10.302,
+          "relative_volume_error_percent": -34.7594304608948
+        },
+        "TC": {
+          "dice": 0.8221547827026637,
+          "hd95_mm": 7.810249675906654,
+          "reference_voxel_count": 130687,
+          "prediction_voxel_count": 91405,
+          "reference_volume_ml": 130.687,
+          "prediction_volume_ml": 91.405,
+          "volume_error_ml": -39.282,
+          "absolute_volume_error_ml": 39.282,
+          "relative_volume_error_percent": -30.058077697093054
+        },
+        "WT": {
+          "dice": 0.9592820028341993,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 168773,
+          "prediction_voxel_count": 169947,
+          "reference_volume_ml": 168.773,
+          "prediction_volume_ml": 169.947,
+          "volume_error_ml": 1.174,
+          "absolute_volume_error_ml": 1.174,
+          "relative_volume_error_percent": 0.6956088947876734
+        }
+      },
+      "model": {
+        "id": "MIC-DKFZ/nnUNet_brats2021",
+        "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+        "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+        "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+        "artifact_sha256": {
+          "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+          "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+          "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+        },
+        "weights_license": "CC-BY-NC-4.0"
+      },
+      "runtime": {
+        "backend": "mps",
+        "python": "3.13.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+        "packages": {
+          "nnunetv2": "2.9.0",
+          "torch": "2.13.0",
+          "numpy": "2.5.5",
+          "nibabel": "5.5.0",
+          "safetensors": "0.8.0",
+          "SimpleITK": "2.6.0"
+        },
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+        "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+        "mps_fallback_env": "1"
+      },
+      "timings": {
+        "inference_seconds": 17.03024545899825,
+        "total_seconds": 19.590639708010713,
+        "peak_rss_bytes": 1322041344
+      },
+      "prediction_sha256": "5982f00d76492699c0a2804ffd653cb56d10f475acaa41bbb7dc8c9f653e277e",
+      "reference_sha256": "540b99136149543c036136c389beedb486db42ec46efc7a4627dbd98a0f8f2af"
+    }
+  ],
+  "summary": {
+    "WT": {
+      "dice": {
+        "n": 8,
+        "mean": 0.9571187127786854,
+        "median": 0.9610897416142572,
+        "min": 0.9066092757989885,
+        "max": 0.978873941933145
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 2.276769304708338,
+        "median": 2.23606797749979,
+        "min": 1.4142135623730951,
+        "max": 3.4641016151377544
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -4.591138803501978,
+        "median": -3.392334511333335,
+        "min": -12.924759235997037,
+        "max": 0.6956088947876734
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 8.206875,
+        "median": 5.857,
+        "min": 1.174,
+        "max": 19.004
+      }
+    },
+    "TC": {
+      "dice": {
+        "n": 8,
+        "mean": 0.9192112713665285,
+        "median": 0.9293297706332575,
+        "min": 0.8221547827026637,
+        "max": 0.9536403676852732
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 3.443469978796015,
+        "median": 2.23606797749979,
+        "min": 1.7320508075688772,
+        "max": 7.810249675906654
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -6.265372389346981,
+        "median": -4.7849622933638125,
+        "min": -30.058077697093054,
+        "max": 7.271702367531003
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 9.49225,
+        "median": 2.8369999999999997,
+        "min": 0.774,
+        "max": 39.282
+      }
+    },
+    "ET": {
+      "dice": {
+        "n": 8,
+        "mean": 0.7959551066672371,
+        "median": 0.8114919719607188,
+        "min": 0.586104816546936,
+        "max": 0.8700965076720127
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 4.312971562345094,
+        "median": 2.995352392457285,
+        "min": 2.23606797749979,
+        "max": 12.36931687685298
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -28.617386213120223,
+        "median": -26.315200088150455,
+        "min": -57.516761925697956,
+        "max": -9.690092495470582
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 12.20225,
+        "median": 8.561499999999999,
+        "min": 1.487,
+        "max": 41.863
+      }
+    }
+  }
+}

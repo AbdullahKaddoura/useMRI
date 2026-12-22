@@ -1,0 +1,48 @@
+{
+  "model": "MIC-DKFZ/nnUNet_brats2021",
+  "revision": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+  "configuration": "nnUNetTrainer__nnUNetPlans__3d_fullres",
+  "fold": "all",
+  "weights_license": "CC-BY-NC-4.0",
+  "source_card": "https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/tree/e150ffeed959ee95adcd8890ad3008227a5acb37",
+  "files": [
+    {
+      "path": "dataset.json",
+      "source_url": "https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/resolve/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/dataset.json",
+      "sha256": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+      "size_bytes": 1759
+    },
+    {
+      "path": "plans.json",
+      "source_url": "https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/resolve/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/plans.json",
+      "sha256": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+      "size_bytes": 11595
+    },
+    {
+      "path": "fold_all/checkpoint_final.safetensors",
+      "source_url": "https://huggingface.co/MIC-DKFZ/nnUNet_brats2021/resolve/e150ffeed959ee95adcd8890ad3008227a5acb37/Dataset137_BraTS2021/nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all/checkpoint_final.safetensors",
+      "sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+      "size_bytes": 62753703
+    }
+  ],
+  "training_data": {
+    "dataset": "BraTS2021 adult glioma training set",
+    "subjects": 1251,
+    "license": "CC-BY-NC-4.0",
+    "reference": "https://www.synapse.org/Synapse:syn25829067/wiki/610863",
+    "citation": [
+      "Baid U, Ghodasara S, Mohan S, et al. (2021). The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification. arXiv:2107.02314. https://doi.org/10.48550/arXiv.2107.02314",
+      "Menze BH, Jakab A, Bauer S, et al. (2015). The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS). IEEE Transactions on Medical Imaging 34(10), 1993-2024. https://doi.org/10.1109/TMI.2014.2377694",
+      "Bakas S, Akbari H, Sotiras A, et al. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features. Scientific Data 4, 170117. https://doi.org/10.1038/sdata.2017.117"
+    ],
+    "training_overlap_with_ssa": "not independently established"
+  },
+  "code": {
+    "repo": "https://github.com/MIC-DKFZ/nnUNet",
+    "release": "2.9.0",
+    "revision": "bdb4e7245912117e19597f674919ffb14b37caa3",
+    "source": "https://github.com/MIC-DKFZ/nnUNet/tree/v2.9.0",
+    "license": "Apache-2.0",
+    "citation": "https://doi.org/10.1038/s41592-020-01008-z"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "dataset": "BraTS-Africa (2023 SSA training-data public processed mirror)",
+  "dataset_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "selection_rule": "First three lexicographically ordered distinct case directories with all four MRI sequences and segmentation file, and provider-published SHA-256 values. Prespecified before inference.",
+  "selected": 3,
+  "scored": 3,
+  "settings": {
+    "channel_order": [
+      "t1c",
+      "t1n",
+      "t2w",
+      "t2f"
+    ],
+    "preprocessing": "Official LoadImaged and NormalizeIntensityd(nonzero=True,channel_wise=True)",
+    "roi_size": [
+      128,
+      128,
+      96
+    ],
+    "sw_batch_size": 1,
+    "overlap": 0.5,
+    "blending": "constant",
+    "padding": "constant zero",
+    "dataloader_workers": 0,
+    "eval_mode": true,
+    "threshold": 0.5,
+    "threshold_operator": ">=",
+    "postprocessing": "Official sigmoid, threshold, ET priority 4, TC priority 1, WT priority 2, else 0",
+    "spatial_output": "Original T1c grid; no spatial preprocessing transform to invert",
+    "changes_from_bundle_defaults": [
+      "CPU or explicit MPS float32 device; AMP disabled",
+      "128x128x96 sliding ROI instead of 240x240x160",
+      "Direct single-case invocation, no dataloader workers or shuffle",
+      "NIfTI writer preserves T1c shape and affine; exact equivalent spatial mapping"
+    ]
+  },
+  "runtime": {
+    "python": "3.11.18",
+    "os": "macOS-26.7.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "backend": "cpu",
+    "dtype": "float32",
+    "mixed_precision": false,
+    "torch_threads": 8,
+    "torch_interop_threads": 1,
+    "packages": {
+      "torch": "2.4.0",
+      "monai": "1.4.0",
+      "numpy": "1.24.4",
+      "nibabel": "5.2.1"
+    },
+    "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+    "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+  },
+  "cases": [
+    {
+      "case_id": "BraTS-SSA-00002-000",
+      "status": "scored",
+      "timings": {
+        "inference_seconds": 120.91842045799422,
+        "total_seconds": 121.69941287500842,
+        "peak_rss_bytes": 4080091136
+      },
+      "regions": {
+        "ET": {
+          "dice": 0.6458469283117367,
+          "hd95_mm": 6.324555320336759,
+          "reference_voxel_count": 21524,
+          "prediction_voxel_count": 10657,
+          "reference_volume_ml": 21.524,
+          "prediction_volume_ml": 10.657,
+          "volume_error_ml": -10.867,
+          "absolute_volume_error_ml": 10.867,
+          "relative_volume_error_percent": -50.48782754134919
+        },
+        "TC": {
+          "dice": 0.8386718434037046,
+          "hd95_mm": 3.605551275463989,
+          "reference_voxel_count": 28127,
+          "prediction_voxel_count": 21325,
+          "reference_volume_ml": 28.127,
+          "prediction_volume_ml": 21.325,
+          "volume_error_ml": -6.802,
+          "absolute_volume_error_ml": 6.802,
+          "relative_volume_error_percent": -24.18316919685711
+        },
+        "WT": {
+          "dice": 0.8802538357891077,
+          "hd95_mm": 4.123105625617661,
+          "reference_voxel_count": 218461,
+          "prediction_voxel_count": 172658,
+          "reference_volume_ml": 218.461,
+          "prediction_volume_ml": 172.658,
+          "volume_error_ml": -45.803,
+          "absolute_volume_error_ml": 45.803,
+          "relative_volume_error_percent": -20.96621364911815
+        }
+      },
+      "prediction_sha256": "6a1f600b315afd43709ca7ebc644f34201fe5d0e8918b6963461fa8dd1799e0d",
+      "reference_sha256": "cca50bf13e27815dc8ca7083ba0fa2f593d1065f644115ef0ac516190faa39f4"
+    },
+    {
+      "case_id": "BraTS-SSA-00007-000",
+      "status": "scored",
+      "timings": {
+        "inference_seconds": 100.80252666700108,
+        "total_seconds": 101.61438883400115,
+        "peak_rss_bytes": 4542824448
+      },
+      "regions": {
+        "ET": {
+          "dice": 0.634339098388613,
+          "hd95_mm": 5.385164807134504,
+          "reference_voxel_count": 82081,
+          "prediction_voxel_count": 38126,
+          "reference_volume_ml": 82.081,
+          "prediction_volume_ml": 38.126,
+          "volume_error_ml": -43.955,
+          "absolute_volume_error_ml": 43.955,
+          "relative_volume_error_percent": -53.55076083381051
+        },
+        "TC": {
+          "dice": 0.8900105565511993,
+          "hd95_mm": 6.164414002968976,
+          "reference_voxel_count": 111812,
+          "prediction_voxel_count": 91853,
+          "reference_volume_ml": 111.812,
+          "prediction_volume_ml": 91.853,
+          "volume_error_ml": -19.959,
+          "absolute_volume_error_ml": 19.959,
+          "relative_volume_error_percent": -17.85049905198011
+        },
+        "WT": {
+          "dice": 0.8430987853111761,
+          "hd95_mm": 9.433981132056603,
+          "reference_voxel_count": 295774,
+          "prediction_voxel_count": 215962,
+          "reference_volume_ml": 295.774,
+          "prediction_volume_ml": 215.962,
+          "volume_error_ml": -79.812,
+          "absolute_volume_error_ml": 79.812,
+          "relative_volume_error_percent": -26.98411625092131
+        }
+      },
+      "prediction_sha256": "75449746ed8d87957dcf54cbf504050ce95431be521c9057f83dc06b619fde20",
+      "reference_sha256": "4edd43b006354c2319b967022c0bfafcae097bc871ee72936867a2d6205db984"
+    },
+    {
+      "case_id": "BraTS-SSA-00008-000",
+      "status": "scored",
+      "timings": {
+        "inference_seconds": 110.80111049998959,
+        "total_seconds": 111.60125208299723,
+        "peak_rss_bytes": 4182605824
+      },
+      "regions": {
+        "ET": {
+          "dice": 0.6960234986300694,
+          "hd95_mm": 5.0990195135927845,
+          "reference_voxel_count": 26016,
+          "prediction_voxel_count": 14497,
+          "reference_volume_ml": 26.016,
+          "prediction_volume_ml": 14.497,
+          "volume_error_ml": -11.519,
+          "absolute_volume_error_ml": 11.519,
+          "relative_volume_error_percent": -44.27659901599016
+        },
+        "TC": {
+          "dice": 0.8698859598659944,
+          "hd95_mm": 4.358898943540674,
+          "reference_voxel_count": 45349,
+          "prediction_voxel_count": 43304,
+          "reference_volume_ml": 45.349,
+          "prediction_volume_ml": 43.304,
+          "volume_error_ml": -2.045,
+          "absolute_volume_error_ml": 2.045,
+          "relative_volume_error_percent": -4.509470991642594
+        },
+        "WT": {
+          "dice": 0.9557733657865727,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 93292,
+          "prediction_voxel_count": 89946,
+          "reference_volume_ml": 93.292,
+          "prediction_volume_ml": 89.946,
+          "volume_error_ml": -3.346,
+          "absolute_volume_error_ml": 3.346,
+          "relative_volume_error_percent": -3.5865883462676327
+        }
+      },
+      "prediction_sha256": "5baf4a9f4a79bfdad142222feb7f941a411fba6429afdd6de21f367aa11310ad",
+      "reference_sha256": "edeb9de38c6aaf7ca1e5c22a2e6a398e294665d13badd312b5c9436d0f446135"
+    }
+  ],
+  "summary": {
+    "ET": {
+      "dice": {
+        "n": 3,
+        "mean": 0.6587365084434731,
+        "median": 0.6458469283117367,
+        "min": 0.634339098388613,
+        "max": 0.6960234986300694
+      },
+      "hd95_mm": {
+        "n": 3,
+        "mean": 5.602913213688016,
+        "median": 5.385164807134504,
+        "min": 5.0990195135927845,
+        "max": 6.324555320336759
+      }
+    },
+    "TC": {
+      "dice": {
+        "n": 3,
+        "mean": 0.8661894532736327,
+        "median": 0.8698859598659944,
+        "min": 0.8386718434037046,
+        "max": 0.8900105565511993
+      },
+      "hd95_mm": {
+        "n": 3,
+        "mean": 4.709621407324546,
+        "median": 4.358898943540674,
+        "min": 3.605551275463989,
+        "max": 6.164414002968976
+      }
+    },
+    "WT": {
+      "dice": {
+        "n": 3,
+        "mean": 0.8930419956289521,
+        "median": 0.8802538357891077,
+        "min": 0.8430987853111761,
+        "max": 0.9557733657865727
+      },
+      "hd95_mm": {
+        "n": 3,
+        "mean": 5.264384911724685,
+        "median": 4.123105625617661,
+        "min": 2.23606797749979,
+        "max": 9.433981132056603
+      }
+    }
+  }
+}

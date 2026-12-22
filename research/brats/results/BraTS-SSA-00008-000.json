@@ -1,0 +1,108 @@
+{
+  "shape": [
+    240,
+    240,
+    155
+  ],
+  "affine": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      239.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "voxel_volume_mm3": 1.0,
+  "unit": "mm",
+  "unit_basis": {
+    "reference": "declared millimeters",
+    "prediction": "declared millimeters"
+  },
+  "region_label_ids": {
+    "ET": {
+      "reference": [
+        3
+      ],
+      "prediction": [
+        4
+      ]
+    },
+    "TC": {
+      "reference": [
+        1,
+        3
+      ],
+      "prediction": [
+        1,
+        4
+      ]
+    },
+    "WT": {
+      "reference": [
+        1,
+        2,
+        3
+      ],
+      "prediction": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "hd95_definition": "95th percentile of pooled bidirectional nearest-neighbor Euclidean distances in world millimeters between six-neighbor surface voxel centers",
+  "empty_region_semantics": "Dice is null when both regions are absent and zero when only one is absent; HD95 is null if either region is absent",
+  "regions": {
+    "ET": {
+      "dice": 0.6960234986300694,
+      "hd95_mm": 5.0990195135927845,
+      "reference_voxel_count": 26016,
+      "prediction_voxel_count": 14497,
+      "reference_volume_ml": 26.016,
+      "prediction_volume_ml": 14.497,
+      "volume_error_ml": -11.519,
+      "absolute_volume_error_ml": 11.519,
+      "relative_volume_error_percent": -44.27659901599016
+    },
+    "TC": {
+      "dice": 0.8698859598659944,
+      "hd95_mm": 4.358898943540674,
+      "reference_voxel_count": 45349,
+      "prediction_voxel_count": 43304,
+      "reference_volume_ml": 45.349,
+      "prediction_volume_ml": 43.304,
+      "volume_error_ml": -2.045,
+      "absolute_volume_error_ml": 2.045,
+      "relative_volume_error_percent": -4.509470991642594
+    },
+    "WT": {
+      "dice": 0.9557733657865727,
+      "hd95_mm": 2.23606797749979,
+      "reference_voxel_count": 93292,
+      "prediction_voxel_count": 89946,
+      "reference_volume_ml": 93.292,
+      "prediction_volume_ml": 89.946,
+      "volume_error_ml": -3.346,
+      "absolute_volume_error_ml": 3.346,
+      "relative_volume_error_percent": -3.5865883462676327
+    }
+  }
+}

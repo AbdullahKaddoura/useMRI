@@ -1,0 +1,61 @@
+{
+  "case": "BraTS-SSA-00002-000",
+  "backend": "MPS with PYTORCH_ENABLE_MPS_FALLBACK=1 (trilinear3d executed on CPU)",
+  "matched_model_inputs_settings_runtime": true,
+  "identical_grid": true,
+  "identical_voxels": true,
+  "different_voxels": 0,
+  "prediction_hashes": {
+    "cpu": "6a1f600b315afd43709ca7ebc644f34201fe5d0e8918b6963461fa8dd1799e0d",
+    "mps_fallback": "6a1f600b315afd43709ca7ebc644f34201fe5d0e8918b6963461fa8dd1799e0d"
+  },
+  "reference_sha256": "cca50bf13e27815dc8ca7083ba0fa2f593d1065f644115ef0ac516190faa39f4",
+  "criteria": {
+    "mean_absolute_dice_delta_at_most": 0.005,
+    "minimum_direct_overlap_at_least": 0.995
+  },
+  "mean_absolute_dice_delta": 0.0,
+  "minimum_direct_overlap": 1.0,
+  "passes_numeric_parity": true,
+  "regions": {
+    "WT": {
+      "direct_prediction_dice": 1.0,
+      "cpu_reference_dice": 0.8802538357891077,
+      "mps_fallback_reference_dice": 0.8802538357891077,
+      "absolute_dice_delta": 0.0,
+      "cpu_reference_hd95_mm": 4.123105625617661,
+      "mps_fallback_reference_hd95_mm": 4.123105625617661
+    },
+    "TC": {
+      "direct_prediction_dice": 1.0,
+      "cpu_reference_dice": 0.8386718434037046,
+      "mps_fallback_reference_dice": 0.8386718434037046,
+      "absolute_dice_delta": 0.0,
+      "cpu_reference_hd95_mm": 3.605551275463989,
+      "mps_fallback_reference_hd95_mm": 3.605551275463989
+    },
+    "ET": {
+      "direct_prediction_dice": 1.0,
+      "cpu_reference_dice": 0.6458469283117367,
+      "mps_fallback_reference_dice": 0.6458469283117367,
+      "absolute_dice_delta": 0.0,
+      "cpu_reference_hd95_mm": 6.324555320336759,
+      "mps_fallback_reference_hd95_mm": 6.324555320336759
+    }
+  },
+  "cpu_timings": {
+    "inference_seconds": 120.91842045799422,
+    "total_seconds": 121.69941287500842,
+    "peak_rss_bytes": 4080091136
+  },
+  "mps_fallback_timings": {
+    "inference_seconds": 15.51729995799542,
+    "total_seconds": 16.56959829200059,
+    "peak_rss_bytes": 875528192
+  },
+  "inference_speedup": 7.792491012309779,
+  "source": {
+    "cpu_receipt_sha256": "74edc2a2adf1837b4e216e93698b378255e8f824aa45835062c196a4c4d5cfbc",
+    "mps_receipt_sha256": "2513e0fc98456080f52ddf88cd942ba8923d8f412bcede38e69b91c09b89800a"
+  }
+}

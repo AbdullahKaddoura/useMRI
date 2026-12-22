@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "application_version": "0.1.0",
+  "completed_at": "2026-12-21T13:33:27.608075+00:00",
+  "input": {
+    "sha256": "ada9c781f492921dfb6adf10f9363686915c93546d7c9c7d1a9c3112b5be1a8f",
+    "sequence": "T1w",
+    "shape": [
+      208,
+      256,
+      256
+    ],
+    "affine": [
+      [
+        0.9985272288322449,
+        -0.04518509283661842,
+        -0.03016892448067665,
+        -96.37017822265625
+      ],
+      [
+        0.04084087535738945,
+        0.9904484748840332,
+        -0.13169603049755096,
+        -106.36727905273438
+      ],
+      [
+        0.03583161532878876,
+        0.130269393324852,
+        0.9908309578895569,
+        -144.50265502929688
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "voxel_volume_mm3": 1.0000042464378607,
+    "orientation": "RAS",
+    "unit": "mm"
+  },
+  "model": {
+    "id": "brainchop-mindmap-fast",
+    "name": "BrainChop MindMap Fast",
+    "region": "brain",
+    "sequence": "T1w",
+    "labels": {
+      "1": "Cerebral-White-Matter",
+      "2": "Cerebral-Cortex",
+      "3": "Lateral-Ventricle",
+      "4": "Inferior-Lateral-Ventricle",
+      "5": "Cerebellum-White-Matter",
+      "6": "Cerebellum-Cortex",
+      "7": "Thalamus",
+      "8": "Caudate",
+      "9": "Putamen",
+      "10": "Pallidum",
+      "11": "3rd-Ventricle",
+      "12": "4th-Ventricle",
+      "13": "Brain-Stem",
+      "14": "Hippocampus",
+      "15": "Amygdala",
+      "16": "Accumbens-area",
+      "17": "VentralDC"
+    },
+    "label_colors": {
+      "1": "#f5f5f5",
+      "2": "#cd3e4e",
+      "3": "#781286",
+      "4": "#c43afa",
+      "5": "#dcf8a4",
+      "6": "#e69422",
+      "7": "#00760e",
+      "8": "#7abadc",
+      "9": "#ec0db0",
+      "10": "#0c30ff",
+      "11": "#ccb68e",
+      "12": "#2acca4",
+      "13": "#779fb0",
+      "14": "#dcd814",
+      "15": "#67ffff",
+      "16": "#ffa500",
+      "17": "#a52a2a"
+    },
+    "source": "https://github.com/neuroneural/brainchop-core/tree/v1.2.0",
+    "label_source": "https://github.com/neuroneural/brainchop-core/blob/v1.2.0/src/models/model16chan18cls/colormap.json",
+    "license": "MIT",
+    "engine_version": "1.2.0",
+    "required_engine_version": "1.2.0"
+  },
+  "execution": {
+    "engine": "BrainChop",
+    "engine_version": "1.2.0",
+    "model_id": "brainchop-mindmap-fast",
+    "backend": "metal",
+    "weights_sha256_prefix": "f6ea86f9",
+    "precision": "turbo",
+    "elapsed_seconds": 1.3571627500059549
+  },
+  "output": {
+    "file": "segmentation.nii.gz",
+    "sha256": "0f3ecd5c9d259939d3e3699afd42d96574a2752f38ae6a45022de8179bcc67ad"
+  },
+  "regions": [
+    {
+      "id": 1,
+      "name": "Cerebral-White-Matter",
+      "voxel_count": 465857,
+      "volume_ml": 465.8589782328025
+    },
+    {
+      "id": 2,
+      "name": "Cerebral-Cortex",
+      "voxel_count": 501678,
+      "volume_ml": 501.6801303444531
+    },
+    {
+      "id": 3,
+      "name": "Lateral-Ventricle",
+      "voxel_count": 8979,
+      "volume_ml": 8.97903812876555
+    },
+    {
+      "id": 4,
+      "name": "Inferior-Lateral-Ventricle",
+      "voxel_count": 445,
+      "volume_ml": 0.44500188966484805
+    },
+    {
+      "id": 5,
+      "name": "Cerebellum-White-Matter",
+      "voxel_count": 29937,
+      "volume_ml": 29.937127125610235
+    },
+    {
+      "id": 6,
+      "name": "Cerebellum-Cortex",
+      "voxel_count": 100732,
+      "volume_ml": 100.73242775217858
+    },
+    {
+      "id": 7,
+      "name": "Thalamus",
+      "voxel_count": 14758,
+      "volume_ml": 14.758062668929949
+    },
+    {
+      "id": 8,
+      "name": "Caudate",
+      "voxel_count": 7114,
+      "volume_ml": 7.114030209158941
+    },
+    {
+      "id": 9,
+      "name": "Putamen",
+      "voxel_count": 9613,
+      "volume_ml": 9.613040821007155
+    },
+    {
+      "id": 10,
+      "name": "Pallidum",
+      "voxel_count": 2869,
+      "volume_ml": 2.869012183030222
+    },
+    {
+      "id": 11,
+      "name": "3rd-Ventricle",
+      "voxel_count": 818,
+      "volume_ml": 0.81800347358617
+    },
+    {
+      "id": 12,
+      "name": "4th-Ventricle",
+      "voxel_count": 1677,
+      "volume_ml": 1.6770071212762923
+    },
+    {
+      "id": 13,
+      "name": "Brain-Stem",
+      "voxel_count": 19202,
+      "volume_ml": 19.2020815400998
+    },
+    {
+      "id": 14,
+      "name": "Hippocampus",
+      "voxel_count": 8548,
+      "volume_ml": 8.548036298550834
+    },
+    {
+      "id": 15,
+      "name": "Amygdala",
+      "voxel_count": 4123,
+      "volume_ml": 4.1230175080633
+    },
+    {
+      "id": 16,
+      "name": "Accumbens-area",
+      "voxel_count": 1140,
+      "volume_ml": 1.1400048409391612
+    },
+    {
+      "id": 17,
+      "name": "VentralDC",
+      "voxel_count": 9018,
+      "volume_ml": 9.018038294376627
+    }
+  ],
+  "intended_use": "Research and education"
+}

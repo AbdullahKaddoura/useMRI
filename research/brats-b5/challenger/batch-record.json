@@ -1,0 +1,122 @@
+{
+  "requested_cases": [
+    "BraTS-SSA-00010-000",
+    "BraTS-SSA-00011-000",
+    "BraTS-SSA-00012-000",
+    "BraTS-SSA-00014-000",
+    "BraTS-SSA-00015-000",
+    "BraTS-SSA-00025-000",
+    "BraTS-SSA-00026-000",
+    "BraTS-SSA-00028-000"
+  ],
+  "environment": {
+    "PYTORCH_ENABLE_MPS_FALLBACK": "1"
+  },
+  "backend": "mps",
+  "results": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "batch_wall_seconds": 26.786735040994245,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "169132a0f9d40e0a8bc50e290a77a91e44db8c4aeef3e420d028b320d0c890fb",
+      "prediction_sha256": "6d3e8b01931b965db0d9b22abe3fcd0c4c08df463327dde26b17480a5d540ed8",
+      "timings": {
+        "inference_seconds": 17.88309925000067,
+        "total_seconds": 26.090995082995505,
+        "peak_rss_bytes": 1045594112
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "batch_wall_seconds": 20.795817124992027,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "a44753c908460c72f985c184f40454dd62a7bdbf2ff646cd340a571dd27457f9",
+      "prediction_sha256": "86a78940ad9f5f4a3a36e6dba8e8d88e4c6440c0b01a7d425b837f1dac446aaa",
+      "timings": {
+        "inference_seconds": 17.52876054200169,
+        "total_seconds": 20.19442070799414,
+        "peak_rss_bytes": 1320976384
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "batch_wall_seconds": 21.02329633300542,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "cc288e0987455637b461a753e73ff9a4947a8b1e2eb845e3f270df26cab2c76a",
+      "prediction_sha256": "be7e48c495bc8ff732e9dc9b5bcec0d20cb9e9da75bf9fdf4fdf8f4f0f8b663c",
+      "timings": {
+        "inference_seconds": 17.637882292008726,
+        "total_seconds": 20.49020445800852,
+        "peak_rss_bytes": 1318780928
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "batch_wall_seconds": 21.19384354200156,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "3f370a84c0d9c3b195cd0854b2642687fafcf372d86467e7b9e2eb35ad008c13",
+      "prediction_sha256": "e149ce9b3b96b1f223e827b69904b964ed911c935cc6e2e23b0360fc90c6db67",
+      "timings": {
+        "inference_seconds": 17.998695750007755,
+        "total_seconds": 20.59157554099511,
+        "peak_rss_bytes": 1323991040
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "batch_wall_seconds": 20.92234337500122,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "215ece2fedbe27f19deb4a202f02ff2e22f509db7cadb3e697cecc25550dfdca",
+      "prediction_sha256": "8012d51f9046faae10ff225d6550e310c650651d4db68135429350088595d95f",
+      "timings": {
+        "inference_seconds": 17.432096999997157,
+        "total_seconds": 20.381475166999735,
+        "peak_rss_bytes": 1330561024
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "batch_wall_seconds": 20.12796816600894,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "f3a7d1bf4a49a4af48e7db64f1420f42568ceb1f5809c3beb43680869f429d81",
+      "prediction_sha256": "d93570da7387a8cccfc25d6457f20a9d1c2c9135eadea9379f81b32718705d08",
+      "timings": {
+        "inference_seconds": 17.038676958996803,
+        "total_seconds": 19.600091124986648,
+        "peak_rss_bytes": 1329627136
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "batch_wall_seconds": 20.077967375007574,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "ae9247769b4dce6d625b5340c4d723ebe86cb52ba5cd26d7544321da22670e7f",
+      "prediction_sha256": "d3374b931208b4f1ddec19ecfef061f1a7c8d13f38660508661c84202ad469b2",
+      "timings": {
+        "inference_seconds": 17.027466290994198,
+        "total_seconds": 19.533429625007557,
+        "peak_rss_bytes": 1319698432
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "batch_wall_seconds": 20.129252792001353,
+      "exit_code": 0,
+      "status": "completed",
+      "receipt_sha256": "abc2611109d52e584352fa195417d2dad7a1cc93bb4f2f59c8d55717e511f6c2",
+      "prediction_sha256": "5982f00d76492699c0a2804ffd653cb56d10f475acaa41bbb7dc8c9f653e277e",
+      "timings": {
+        "inference_seconds": 17.03024545899825,
+        "total_seconds": 19.590639708010713,
+        "peak_rss_bytes": 1322041344
+      }
+    }
+  ]
+}

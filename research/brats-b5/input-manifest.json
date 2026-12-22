@@ -1,0 +1,788 @@
+{
+  "dataset": "BraTS-Africa (2023 SSA training-data public processed mirror)",
+  "original_source": "https://www.cancerimagingarchive.net/collection/brats-africa/",
+  "original_doi": "10.7937/v8h6-8x67",
+  "attribution": "Adewole et al. (2024), Expanding the Brain Tumor Segmentation (BraTS) data to include African Populations (BraTS-Africa), v1, The Cancer Imaging Archive, DOI 10.7937/v8h6-8x67.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "usage_policy": "https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/",
+  "mirror": "https://huggingface.co/datasets/MedOtter/brats2023-ssa",
+  "mirror_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "selection_rule": "First eight lexicographically ordered distinct eligible case directories after excluding the three frozen B4 subjects (00002, 00007, 00008); eligibility solely requires all four MRI sequences plus segmentation and provider SHA-256 metadata. Prespecified before any B5 inference or annotation inspection.",
+  "selection_time_dubai": "2026-12-21T22:18:08.897450+04:00",
+  "limitations": [
+    "Third-party public processed-data mirror, not official TCIA distribution; provider SHA-256 checks verify bytes match pinned mirror, not independently establish original TCIA file identity.",
+    "MONAI reported BraTS 2018 training; 2023 SSA is candidate external-domain data, training patient overlap not independently cross-matched.",
+    "Selected training split within SSA; fixed new eight-subject comparison cohort. Non-overlap with B4 mirrored subject directory IDs verified; patient-level historical training overlap not verified. No broad clinical performance claim from this cohort."
+  ],
+  "cases": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00010-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00010-000/BraTS-SSA-00010-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00010-000/BraTS-SSA-00010-000-t1c.nii.gz",
+          "provider_sha256": "6375a92d7b9c3a5571732d0d4b58bc63551adc7fdbe8349aed4c596c7eb28079",
+          "provider_size_bytes": 3629034,
+          "verification_status": "verified",
+          "sha256": "6375a92d7b9c3a5571732d0d4b58bc63551adc7fdbe8349aed4c596c7eb28079",
+          "size_bytes": 3629034
+        },
+        {
+          "name": "BraTS-SSA-00010-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00010-000/BraTS-SSA-00010-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00010-000/BraTS-SSA-00010-000-t1n.nii.gz",
+          "provider_sha256": "c88e63a52ae3573e3d1d083506148710fa79c3104ff09852f5ef3bcf2906a734",
+          "provider_size_bytes": 3654626,
+          "verification_status": "verified",
+          "sha256": "c88e63a52ae3573e3d1d083506148710fa79c3104ff09852f5ef3bcf2906a734",
+          "size_bytes": 3654626
+        },
+        {
+          "name": "BraTS-SSA-00010-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00010-000/BraTS-SSA-00010-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00010-000/BraTS-SSA-00010-000-t2w.nii.gz",
+          "provider_sha256": "b842f2b66ae2e4ca668f7227fa4de90593867075b381733149e0fea363032e88",
+          "provider_size_bytes": 4015320,
+          "verification_status": "verified",
+          "sha256": "b842f2b66ae2e4ca668f7227fa4de90593867075b381733149e0fea363032e88",
+          "size_bytes": 4015320
+        },
+        {
+          "name": "BraTS-SSA-00010-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00010-000/BraTS-SSA-00010-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00010-000/BraTS-SSA-00010-000-t2f.nii.gz",
+          "provider_sha256": "c1b33ca7ddafbac4567c72a8da386267e6387afc72b5252391dafc8802a24cd1",
+          "provider_size_bytes": 3864798,
+          "verification_status": "verified",
+          "sha256": "c1b33ca7ddafbac4567c72a8da386267e6387afc72b5252391dafc8802a24cd1",
+          "size_bytes": 3864798
+        },
+        {
+          "name": "BraTS-SSA-00010-000-seg.nii.gz",
+          "path": "BraTS-SSA-00010-000/BraTS-SSA-00010-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00010-000/BraTS-SSA-00010-000-seg.nii.gz",
+          "provider_sha256": "e9fb787e177bd8a845cde3da0d501484b02e6ed01ce98c85005294810d82625b",
+          "provider_size_bytes": 70585,
+          "verification_status": "verified",
+          "sha256": "e9fb787e177bd8a845cde3da0d501484b02e6ed01ce98c85005294810d82625b",
+          "size_bytes": 70585
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00011-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00011-000/BraTS-SSA-00011-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00011-000/BraTS-SSA-00011-000-t1c.nii.gz",
+          "provider_sha256": "979be547efd179ff0fe1ae832b1241c49fd0bdbbe45f9af1643e5469c81fc381",
+          "provider_size_bytes": 3285404,
+          "verification_status": "verified",
+          "sha256": "979be547efd179ff0fe1ae832b1241c49fd0bdbbe45f9af1643e5469c81fc381",
+          "size_bytes": 3285404
+        },
+        {
+          "name": "BraTS-SSA-00011-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00011-000/BraTS-SSA-00011-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00011-000/BraTS-SSA-00011-000-t1n.nii.gz",
+          "provider_sha256": "13e00d8832946fb512df0a5608d583e3986b527429d313843058b0675777b27f",
+          "provider_size_bytes": 3360790,
+          "verification_status": "verified",
+          "sha256": "13e00d8832946fb512df0a5608d583e3986b527429d313843058b0675777b27f",
+          "size_bytes": 3360790
+        },
+        {
+          "name": "BraTS-SSA-00011-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00011-000/BraTS-SSA-00011-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00011-000/BraTS-SSA-00011-000-t2w.nii.gz",
+          "provider_sha256": "3ad25f9d9797405cad2a2058d220fbc7ab009379fb412d0377d3dd38afb03708",
+          "provider_size_bytes": 3657469,
+          "verification_status": "verified",
+          "sha256": "3ad25f9d9797405cad2a2058d220fbc7ab009379fb412d0377d3dd38afb03708",
+          "size_bytes": 3657469
+        },
+        {
+          "name": "BraTS-SSA-00011-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00011-000/BraTS-SSA-00011-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00011-000/BraTS-SSA-00011-000-t2f.nii.gz",
+          "provider_sha256": "e3b04ff9401f2b37eafd42bd2f5bd3372db9816fd0457f5cc4fde1b571281278",
+          "provider_size_bytes": 3641860,
+          "verification_status": "verified",
+          "sha256": "e3b04ff9401f2b37eafd42bd2f5bd3372db9816fd0457f5cc4fde1b571281278",
+          "size_bytes": 3641860
+        },
+        {
+          "name": "BraTS-SSA-00011-000-seg.nii.gz",
+          "path": "BraTS-SSA-00011-000/BraTS-SSA-00011-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00011-000/BraTS-SSA-00011-000-seg.nii.gz",
+          "provider_sha256": "e5c75533bd3fd931e1b00b2cd201e55b800802bfa885fc29d21f790149065243",
+          "provider_size_bytes": 66603,
+          "verification_status": "verified",
+          "sha256": "e5c75533bd3fd931e1b00b2cd201e55b800802bfa885fc29d21f790149065243",
+          "size_bytes": 66603
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00012-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00012-000/BraTS-SSA-00012-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00012-000/BraTS-SSA-00012-000-t1c.nii.gz",
+          "provider_sha256": "278980affecffac9c848bd307e6e92734480810a7e36ac6522d2996759f6fc1f",
+          "provider_size_bytes": 3122387,
+          "verification_status": "verified",
+          "sha256": "278980affecffac9c848bd307e6e92734480810a7e36ac6522d2996759f6fc1f",
+          "size_bytes": 3122387
+        },
+        {
+          "name": "BraTS-SSA-00012-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00012-000/BraTS-SSA-00012-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00012-000/BraTS-SSA-00012-000-t1n.nii.gz",
+          "provider_sha256": "0924cf01a9d8b0729b35f2f90766700c4c3d312eaae01793eb25c21eb6f550dd",
+          "provider_size_bytes": 3229198,
+          "verification_status": "verified",
+          "sha256": "0924cf01a9d8b0729b35f2f90766700c4c3d312eaae01793eb25c21eb6f550dd",
+          "size_bytes": 3229198
+        },
+        {
+          "name": "BraTS-SSA-00012-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00012-000/BraTS-SSA-00012-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00012-000/BraTS-SSA-00012-000-t2w.nii.gz",
+          "provider_sha256": "3855c8f6b5907477bb5bb0d7a37296c81684ed6ba317e258e23df2302d2516ef",
+          "provider_size_bytes": 3461495,
+          "verification_status": "verified",
+          "sha256": "3855c8f6b5907477bb5bb0d7a37296c81684ed6ba317e258e23df2302d2516ef",
+          "size_bytes": 3461495
+        },
+        {
+          "name": "BraTS-SSA-00012-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00012-000/BraTS-SSA-00012-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00012-000/BraTS-SSA-00012-000-t2f.nii.gz",
+          "provider_sha256": "15392e742193d27325dd59cc04e8773e325ebebddad2fd456fb221abd320f123",
+          "provider_size_bytes": 3442270,
+          "verification_status": "verified",
+          "sha256": "15392e742193d27325dd59cc04e8773e325ebebddad2fd456fb221abd320f123",
+          "size_bytes": 3442270
+        },
+        {
+          "name": "BraTS-SSA-00012-000-seg.nii.gz",
+          "path": "BraTS-SSA-00012-000/BraTS-SSA-00012-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00012-000/BraTS-SSA-00012-000-seg.nii.gz",
+          "provider_sha256": "63abacb58fc8c4f36254ac873b56afc1d56f341233a5340ff55a160abfa5f20b",
+          "provider_size_bytes": 57067,
+          "verification_status": "verified",
+          "sha256": "63abacb58fc8c4f36254ac873b56afc1d56f341233a5340ff55a160abfa5f20b",
+          "size_bytes": 57067
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00014-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00014-000/BraTS-SSA-00014-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00014-000/BraTS-SSA-00014-000-t1c.nii.gz",
+          "provider_sha256": "4afd7a310f409facdf5f9e9537dc7aa183be15d8a69865d1655b3bcae212eeb8",
+          "provider_size_bytes": 3551723,
+          "verification_status": "verified",
+          "sha256": "4afd7a310f409facdf5f9e9537dc7aa183be15d8a69865d1655b3bcae212eeb8",
+          "size_bytes": 3551723
+        },
+        {
+          "name": "BraTS-SSA-00014-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00014-000/BraTS-SSA-00014-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00014-000/BraTS-SSA-00014-000-t1n.nii.gz",
+          "provider_sha256": "fd0e5780a6c68ff6d32cdc544b22132257bf86e3795563158a3558d42ff0d3cf",
+          "provider_size_bytes": 3613961,
+          "verification_status": "verified",
+          "sha256": "fd0e5780a6c68ff6d32cdc544b22132257bf86e3795563158a3558d42ff0d3cf",
+          "size_bytes": 3613961
+        },
+        {
+          "name": "BraTS-SSA-00014-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00014-000/BraTS-SSA-00014-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00014-000/BraTS-SSA-00014-000-t2w.nii.gz",
+          "provider_sha256": "0f8b49310f4bcc3d2e6ecf4509258128976a9680edd94b038a593d755aa393f1",
+          "provider_size_bytes": 3963337,
+          "verification_status": "verified",
+          "sha256": "0f8b49310f4bcc3d2e6ecf4509258128976a9680edd94b038a593d755aa393f1",
+          "size_bytes": 3963337
+        },
+        {
+          "name": "BraTS-SSA-00014-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00014-000/BraTS-SSA-00014-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00014-000/BraTS-SSA-00014-000-t2f.nii.gz",
+          "provider_sha256": "2c6d851f91ccba2c58f8e51b19a2c2d8a05a57f9e95378d88ceed5a8a1979dc2",
+          "provider_size_bytes": 3807529,
+          "verification_status": "verified",
+          "sha256": "2c6d851f91ccba2c58f8e51b19a2c2d8a05a57f9e95378d88ceed5a8a1979dc2",
+          "size_bytes": 3807529
+        },
+        {
+          "name": "BraTS-SSA-00014-000-seg.nii.gz",
+          "path": "BraTS-SSA-00014-000/BraTS-SSA-00014-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00014-000/BraTS-SSA-00014-000-seg.nii.gz",
+          "provider_sha256": "4d329a3643cb87ff10b97a46f75a9e3e200ac27cba9ce02de1c810a5af4bf1dd",
+          "provider_size_bytes": 51961,
+          "verification_status": "verified",
+          "sha256": "4d329a3643cb87ff10b97a46f75a9e3e200ac27cba9ce02de1c810a5af4bf1dd",
+          "size_bytes": 51961
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00015-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00015-000/BraTS-SSA-00015-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00015-000/BraTS-SSA-00015-000-t1c.nii.gz",
+          "provider_sha256": "19f9896148b232e113c0ea8e350d4e0732e744b58214c4a45bda1f575e2d6e48",
+          "provider_size_bytes": 4210220,
+          "verification_status": "verified",
+          "sha256": "19f9896148b232e113c0ea8e350d4e0732e744b58214c4a45bda1f575e2d6e48",
+          "size_bytes": 4210220
+        },
+        {
+          "name": "BraTS-SSA-00015-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00015-000/BraTS-SSA-00015-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00015-000/BraTS-SSA-00015-000-t1n.nii.gz",
+          "provider_sha256": "d00664d4d70adbb6bd8e301b50c4491611c90705826ad6a124bfdf8a3327d75e",
+          "provider_size_bytes": 4270740,
+          "verification_status": "verified",
+          "sha256": "d00664d4d70adbb6bd8e301b50c4491611c90705826ad6a124bfdf8a3327d75e",
+          "size_bytes": 4270740
+        },
+        {
+          "name": "BraTS-SSA-00015-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00015-000/BraTS-SSA-00015-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00015-000/BraTS-SSA-00015-000-t2w.nii.gz",
+          "provider_sha256": "d135f800be5fb4ece54324f73eaf081eb892cc491ea72a317060cb030934653c",
+          "provider_size_bytes": 4566865,
+          "verification_status": "verified",
+          "sha256": "d135f800be5fb4ece54324f73eaf081eb892cc491ea72a317060cb030934653c",
+          "size_bytes": 4566865
+        },
+        {
+          "name": "BraTS-SSA-00015-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00015-000/BraTS-SSA-00015-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00015-000/BraTS-SSA-00015-000-t2f.nii.gz",
+          "provider_sha256": "1497256f2786d2fc9fd96b14ca942401264ee91bba135f1baac0b9e876243e30",
+          "provider_size_bytes": 4528149,
+          "verification_status": "verified",
+          "sha256": "1497256f2786d2fc9fd96b14ca942401264ee91bba135f1baac0b9e876243e30",
+          "size_bytes": 4528149
+        },
+        {
+          "name": "BraTS-SSA-00015-000-seg.nii.gz",
+          "path": "BraTS-SSA-00015-000/BraTS-SSA-00015-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00015-000/BraTS-SSA-00015-000-seg.nii.gz",
+          "provider_sha256": "b87a1906425ab5cddd3194e691cdeb4db7197103b760fecee58ede9688656c59",
+          "provider_size_bytes": 90405,
+          "verification_status": "verified",
+          "sha256": "b87a1906425ab5cddd3194e691cdeb4db7197103b760fecee58ede9688656c59",
+          "size_bytes": 90405
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00025-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00025-000/BraTS-SSA-00025-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00025-000/BraTS-SSA-00025-000-t1c.nii.gz",
+          "provider_sha256": "041719b41498972b9d91de9fa2fc200526b0292e2c2bd663d64611843bba35ae",
+          "provider_size_bytes": 4558006,
+          "verification_status": "verified",
+          "sha256": "041719b41498972b9d91de9fa2fc200526b0292e2c2bd663d64611843bba35ae",
+          "size_bytes": 4558006
+        },
+        {
+          "name": "BraTS-SSA-00025-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00025-000/BraTS-SSA-00025-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00025-000/BraTS-SSA-00025-000-t1n.nii.gz",
+          "provider_sha256": "686477ebc66fadfec02bb2c5fdd937519903e25b6f926a62da6a2c5189cf3cff",
+          "provider_size_bytes": 4629540,
+          "verification_status": "verified",
+          "sha256": "686477ebc66fadfec02bb2c5fdd937519903e25b6f926a62da6a2c5189cf3cff",
+          "size_bytes": 4629540
+        },
+        {
+          "name": "BraTS-SSA-00025-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00025-000/BraTS-SSA-00025-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00025-000/BraTS-SSA-00025-000-t2w.nii.gz",
+          "provider_sha256": "8899f3fdac8bef1515f0c8bc56a7e9a0467fa6e43776ae1355f7c18584350c99",
+          "provider_size_bytes": 5016627,
+          "verification_status": "verified",
+          "sha256": "8899f3fdac8bef1515f0c8bc56a7e9a0467fa6e43776ae1355f7c18584350c99",
+          "size_bytes": 5016627
+        },
+        {
+          "name": "BraTS-SSA-00025-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00025-000/BraTS-SSA-00025-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00025-000/BraTS-SSA-00025-000-t2f.nii.gz",
+          "provider_sha256": "9575a1fc7e1800ba9c87ce3a7c7682f9c02db97a55765a6d911ce2241684f5a1",
+          "provider_size_bytes": 4937582,
+          "verification_status": "verified",
+          "sha256": "9575a1fc7e1800ba9c87ce3a7c7682f9c02db97a55765a6d911ce2241684f5a1",
+          "size_bytes": 4937582
+        },
+        {
+          "name": "BraTS-SSA-00025-000-seg.nii.gz",
+          "path": "BraTS-SSA-00025-000/BraTS-SSA-00025-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00025-000/BraTS-SSA-00025-000-seg.nii.gz",
+          "provider_sha256": "2765dace86d218c64826996faf8af31102b4d774e7cfc6a5f73091127f01dbbd",
+          "provider_size_bytes": 79232,
+          "verification_status": "verified",
+          "sha256": "2765dace86d218c64826996faf8af31102b4d774e7cfc6a5f73091127f01dbbd",
+          "size_bytes": 79232
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00026-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00026-000/BraTS-SSA-00026-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00026-000/BraTS-SSA-00026-000-t1c.nii.gz",
+          "provider_sha256": "baa796d6a5df2ed02a1e3a6df1644c6fcd402c510e1e535d4def008a13616e15",
+          "provider_size_bytes": 3548730,
+          "verification_status": "verified",
+          "sha256": "baa796d6a5df2ed02a1e3a6df1644c6fcd402c510e1e535d4def008a13616e15",
+          "size_bytes": 3548730
+        },
+        {
+          "name": "BraTS-SSA-00026-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00026-000/BraTS-SSA-00026-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00026-000/BraTS-SSA-00026-000-t1n.nii.gz",
+          "provider_sha256": "92b380fb7521b15a3ea3aa5d4224b1b4717e220649dc7c5ba1794d753e73e6d5",
+          "provider_size_bytes": 3640667,
+          "verification_status": "verified",
+          "sha256": "92b380fb7521b15a3ea3aa5d4224b1b4717e220649dc7c5ba1794d753e73e6d5",
+          "size_bytes": 3640667
+        },
+        {
+          "name": "BraTS-SSA-00026-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00026-000/BraTS-SSA-00026-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00026-000/BraTS-SSA-00026-000-t2w.nii.gz",
+          "provider_sha256": "4bc94241db72f899c112f2370ad08103f679365976cf44a558a155fc856d077b",
+          "provider_size_bytes": 3867089,
+          "verification_status": "verified",
+          "sha256": "4bc94241db72f899c112f2370ad08103f679365976cf44a558a155fc856d077b",
+          "size_bytes": 3867089
+        },
+        {
+          "name": "BraTS-SSA-00026-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00026-000/BraTS-SSA-00026-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00026-000/BraTS-SSA-00026-000-t2f.nii.gz",
+          "provider_sha256": "c3f305d88e071c4a99ae0cac9c6bf797acee5655830778fe6166f69a9d223ea9",
+          "provider_size_bytes": 3854518,
+          "verification_status": "verified",
+          "sha256": "c3f305d88e071c4a99ae0cac9c6bf797acee5655830778fe6166f69a9d223ea9",
+          "size_bytes": 3854518
+        },
+        {
+          "name": "BraTS-SSA-00026-000-seg.nii.gz",
+          "path": "BraTS-SSA-00026-000/BraTS-SSA-00026-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00026-000/BraTS-SSA-00026-000-seg.nii.gz",
+          "provider_sha256": "96eec2c034620ec8d6b4bae4739435cebad98818b41f3a94a70d95fcbf40d3b1",
+          "provider_size_bytes": 61440,
+          "verification_status": "verified",
+          "sha256": "96eec2c034620ec8d6b4bae4739435cebad98818b41f3a94a70d95fcbf40d3b1",
+          "size_bytes": 61440
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "status": "verified",
+      "files": [
+        {
+          "name": "BraTS-SSA-00028-000-t1c.nii.gz",
+          "path": "BraTS-SSA-00028-000/BraTS-SSA-00028-000-t1c.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00028-000/BraTS-SSA-00028-000-t1c.nii.gz",
+          "provider_sha256": "abde70dd4b30f3bbc18afa2d09c83d6558983a9f066cff250f5ad18911c95611",
+          "provider_size_bytes": 3444492,
+          "verification_status": "verified",
+          "sha256": "abde70dd4b30f3bbc18afa2d09c83d6558983a9f066cff250f5ad18911c95611",
+          "size_bytes": 3444492
+        },
+        {
+          "name": "BraTS-SSA-00028-000-t1n.nii.gz",
+          "path": "BraTS-SSA-00028-000/BraTS-SSA-00028-000-t1n.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00028-000/BraTS-SSA-00028-000-t1n.nii.gz",
+          "provider_sha256": "978052d8d7cf743a447c3daade0e5771ea094aa875960d07c4291f384b656084",
+          "provider_size_bytes": 3542210,
+          "verification_status": "verified",
+          "sha256": "978052d8d7cf743a447c3daade0e5771ea094aa875960d07c4291f384b656084",
+          "size_bytes": 3542210
+        },
+        {
+          "name": "BraTS-SSA-00028-000-t2w.nii.gz",
+          "path": "BraTS-SSA-00028-000/BraTS-SSA-00028-000-t2w.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00028-000/BraTS-SSA-00028-000-t2w.nii.gz",
+          "provider_sha256": "1256142b6f1add98cc5646def25def8072e07f3df4fe5edd9ea3f300518995d9",
+          "provider_size_bytes": 3868960,
+          "verification_status": "verified",
+          "sha256": "1256142b6f1add98cc5646def25def8072e07f3df4fe5edd9ea3f300518995d9",
+          "size_bytes": 3868960
+        },
+        {
+          "name": "BraTS-SSA-00028-000-t2f.nii.gz",
+          "path": "BraTS-SSA-00028-000/BraTS-SSA-00028-000-t2f.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00028-000/BraTS-SSA-00028-000-t2f.nii.gz",
+          "provider_sha256": "ef07e78e490aee7332bd29a9f87a6cfd08100bf18da57cfcce49740b8301c536",
+          "provider_size_bytes": 3824370,
+          "verification_status": "verified",
+          "sha256": "ef07e78e490aee7332bd29a9f87a6cfd08100bf18da57cfcce49740b8301c536",
+          "size_bytes": 3824370
+        },
+        {
+          "name": "BraTS-SSA-00028-000-seg.nii.gz",
+          "path": "BraTS-SSA-00028-000/BraTS-SSA-00028-000-seg.nii.gz",
+          "url": "https://huggingface.co/datasets/MedOtter/brats2023-ssa/resolve/76608935145af0fb74a74b68f041471aa494f0f6/ASNR-MICCAI-BraTS2023-SSA-Challenge-TrainingData_V2/BraTS-SSA-00028-000/BraTS-SSA-00028-000-seg.nii.gz",
+          "provider_sha256": "540b99136149543c036136c389beedb486db42ec46efc7a4627dbd98a0f8f2af",
+          "provider_size_bytes": 63434,
+          "verification_status": "verified",
+          "sha256": "540b99136149543c036136c389beedb486db42ec46efc7a4627dbd98a0f8f2af",
+          "size_bytes": 63434
+        }
+      ],
+      "geometry": {
+        "shape": [
+          240,
+          240,
+          155
+        ],
+        "affine": [
+          [
+            1.0,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            1.0,
+            -0.0,
+            239.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "voxel_spacing_mm": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "reference_header_matches": true,
+        "reference_label_values_examined": false
+      }
+    }
+  ]
+}

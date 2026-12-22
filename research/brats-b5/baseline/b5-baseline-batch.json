@@ -1,0 +1,345 @@
+{
+  "started_at_utc": "2026-12-21T18:20:29.579882+00:00",
+  "requested_cases": [
+    "BraTS-SSA-00010-000",
+    "BraTS-SSA-00011-000",
+    "BraTS-SSA-00012-000",
+    "BraTS-SSA-00014-000",
+    "BraTS-SSA-00015-000",
+    "BraTS-SSA-00025-000",
+    "BraTS-SSA-00026-000",
+    "BraTS-SSA-00028-000"
+  ],
+  "completed_cases": [
+    "BraTS-SSA-00010-000",
+    "BraTS-SSA-00011-000",
+    "BraTS-SSA-00012-000",
+    "BraTS-SSA-00014-000",
+    "BraTS-SSA-00015-000",
+    "BraTS-SSA-00025-000",
+    "BraTS-SSA-00026-000",
+    "BraTS-SSA-00028-000"
+  ],
+  "failed_cases": [],
+  "mirror_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "selection_rule": "First eight lexicographically ordered distinct eligible case directories after excluding the three frozen B4 subjects (00002, 00007, 00008); eligibility solely requires all four MRI sequences plus segmentation and provider SHA-256 metadata. Prespecified before any B5 inference or annotation inspection.",
+  "execution_environment": {
+    "PYTORCH_ENABLE_MPS_FALLBACK": "1",
+    "backend_argument": "mps",
+    "runs": "sequential"
+  },
+  "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60",
+  "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+  "input_verification_scope": "Verify four MRI channel file hashes and sizes before inference; reference not read.",
+  "parity_source": {
+    "path": "work/brats-b5/runtime-parity/parity-result.json",
+    "sha256": "715aed749c60fd00fb7e8b919280c707c57c5808119a40ca49df2d69b1831f58"
+  },
+  "results": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:20:29.590966+00:00",
+      "input_sha256": {
+        "t1c": "6375a92d7b9c3a5571732d0d4b58bc63551adc7fdbe8349aed4c596c7eb28079",
+        "t1n": "c88e63a52ae3573e3d1d083506148710fa79c3104ff09852f5ef3bcf2906a734",
+        "t2w": "b842f2b66ae2e4ca668f7227fa4de90593867075b381733149e0fea363032e88",
+        "t2f": "c1b33ca7ddafbac4567c72a8da386267e6387afc72b5252391dafc8802a24cd1"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00010-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00010-000.log",
+      "subprocess_wall_seconds": 18.929567917002714,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00010-000/receipt.json",
+      "receipt_sha256": "f14efdebd51b3f159df6d16014d29bd9566612a2fb35d3ae240ca7f03832d153",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00010-000/prediction.nii.gz",
+      "prediction_sha256": "c9a92af45a5078d3c6e5f787f4dc9261af525fb1f97c921c7a875354d024c7e5",
+      "timings": {
+        "inference_seconds": 15.223363124998286,
+        "total_seconds": 16.33286454199697,
+        "peak_rss_bytes": 882081792
+      },
+      "label_counts": {
+        "0": 8780909,
+        "1": 54194,
+        "2": 71407,
+        "4": 21490
+      },
+      "ended_at_utc": "2026-12-21T18:20:48.529718+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:20:48.530214+00:00",
+      "input_sha256": {
+        "t1c": "979be547efd179ff0fe1ae832b1241c49fd0bdbbe45f9af1643e5469c81fc381",
+        "t1n": "13e00d8832946fb512df0a5608d583e3986b527429d313843058b0675777b27f",
+        "t2w": "3ad25f9d9797405cad2a2058d220fbc7ab009379fb412d0377d3dd38afb03708",
+        "t2f": "e3b04ff9401f2b37eafd42bd2f5bd3372db9816fd0457f5cc4fde1b571281278"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00011-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00011-000.log",
+      "subprocess_wall_seconds": 18.639587749989005,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00011-000/receipt.json",
+      "receipt_sha256": "eddcf408b31b97c0c1018126b2872699dc3abf24a21e6b8d99ff160301aacad0",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00011-000/prediction.nii.gz",
+      "prediction_sha256": "a86c17bb1ef4421c9b2eaa5c7beab7da5a362ef8be2ecf51658842491916a5e9",
+      "timings": {
+        "inference_seconds": 15.18334491699352,
+        "total_seconds": 16.047606874999474,
+        "peak_rss_bytes": 911474688
+      },
+      "label_counts": {
+        "0": 8748256,
+        "1": 35393,
+        "2": 133887,
+        "4": 10464
+      },
+      "ended_at_utc": "2026-12-21T18:21:07.182446+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:21:07.183137+00:00",
+      "input_sha256": {
+        "t1c": "278980affecffac9c848bd307e6e92734480810a7e36ac6522d2996759f6fc1f",
+        "t1n": "0924cf01a9d8b0729b35f2f90766700c4c3d312eaae01793eb25c21eb6f550dd",
+        "t2w": "3855c8f6b5907477bb5bb0d7a37296c81684ed6ba317e258e23df2302d2516ef",
+        "t2f": "15392e742193d27325dd59cc04e8773e325ebebddad2fd456fb221abd320f123"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00012-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00012-000.log",
+      "subprocess_wall_seconds": 18.584444374995655,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00012-000/receipt.json",
+      "receipt_sha256": "8f62899a420db42ff790a06dea5e64a469c7d3786d05be60fd8887c75ef26d99",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00012-000/prediction.nii.gz",
+      "prediction_sha256": "d92426c8c4c4dcdedc14349d0641eefad5bcc6bc561614a4d3463853553087e8",
+      "timings": {
+        "inference_seconds": 15.199972791990149,
+        "total_seconds": 15.990758042011294,
+        "peak_rss_bytes": 938393600
+      },
+      "label_counts": {
+        "0": 8798702,
+        "1": 16641,
+        "2": 97220,
+        "4": 15437
+      },
+      "ended_at_utc": "2026-12-21T18:21:25.780699+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:21:25.781333+00:00",
+      "input_sha256": {
+        "t1c": "4afd7a310f409facdf5f9e9537dc7aa183be15d8a69865d1655b3bcae212eeb8",
+        "t1n": "fd0e5780a6c68ff6d32cdc544b22132257bf86e3795563158a3558d42ff0d3cf",
+        "t2w": "0f8b49310f4bcc3d2e6ecf4509258128976a9680edd94b038a593d755aa393f1",
+        "t2f": "2c6d851f91ccba2c58f8e51b19a2c2d8a05a57f9e95378d88ceed5a8a1979dc2"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00014-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00014-000.log",
+      "subprocess_wall_seconds": 18.591461791991605,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00014-000/receipt.json",
+      "receipt_sha256": "4bb69545da887a63ea917e3b716b7e295065c17943e6640ee1e57d54dffec3b4",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00014-000/prediction.nii.gz",
+      "prediction_sha256": "98dc6feb41a2027647c6dee29220a69d07093199fbdff4321faa11100182fced",
+      "timings": {
+        "inference_seconds": 15.124029416998383,
+        "total_seconds": 15.975214790989412,
+        "peak_rss_bytes": 920420352
+      },
+      "label_counts": {
+        "0": 8829462,
+        "1": 4662,
+        "2": 87949,
+        "4": 5927
+      },
+      "ended_at_utc": "2026-12-21T18:21:44.386857+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:21:44.387521+00:00",
+      "input_sha256": {
+        "t1c": "19f9896148b232e113c0ea8e350d4e0732e744b58214c4a45bda1f575e2d6e48",
+        "t1n": "d00664d4d70adbb6bd8e301b50c4491611c90705826ad6a124bfdf8a3327d75e",
+        "t2w": "d135f800be5fb4ece54324f73eaf081eb892cc491ea72a317060cb030934653c",
+        "t2f": "1497256f2786d2fc9fd96b14ca942401264ee91bba135f1baac0b9e876243e30"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00015-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00015-000.log",
+      "subprocess_wall_seconds": 18.44003033300396,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00015-000/receipt.json",
+      "receipt_sha256": "e2255cec2221531da645c320ea43064590662f9ebaacb90ca8f62e0e7ae18ef9",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00015-000/prediction.nii.gz",
+      "prediction_sha256": "831699c0fe83538a5bbd4c65c044a121e8875cb4ea31c2b61a98bf28c85886a7",
+      "timings": {
+        "inference_seconds": 15.142481417002273,
+        "total_seconds": 15.9463075419917,
+        "peak_rss_bytes": 964608000
+      },
+      "label_counts": {
+        "0": 8726621,
+        "1": 37535,
+        "2": 154079,
+        "4": 9765
+      },
+      "ended_at_utc": "2026-12-21T18:22:02.839710+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:22:02.840288+00:00",
+      "input_sha256": {
+        "t1c": "041719b41498972b9d91de9fa2fc200526b0292e2c2bd663d64611843bba35ae",
+        "t1n": "686477ebc66fadfec02bb2c5fdd937519903e25b6f926a62da6a2c5189cf3cff",
+        "t2w": "8899f3fdac8bef1515f0c8bc56a7e9a0467fa6e43776ae1355f7c18584350c99",
+        "t2f": "9575a1fc7e1800ba9c87ce3a7c7682f9c02db97a55765a6d911ce2241684f5a1"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00025-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00025-000.log",
+      "subprocess_wall_seconds": 18.573602916992968,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00025-000/receipt.json",
+      "receipt_sha256": "4e3330fa37cd24fd464965b29d533ee73cf3946a73aa0fc0c8c8e04e109e7539",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00025-000/prediction.nii.gz",
+      "prediction_sha256": "0b231f851d8f8d1a7c470ce0d7a38dcf2fc912f7eea74c34c963a87205e778a6",
+      "timings": {
+        "inference_seconds": 15.143261457997141,
+        "total_seconds": 16.018914125001174,
+        "peak_rss_bytes": 922255360
+      },
+      "label_counts": {
+        "0": 8726903,
+        "1": 50099,
+        "2": 125641,
+        "4": 25357
+      },
+      "ended_at_utc": "2026-12-21T18:22:21.429126+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:22:21.429753+00:00",
+      "input_sha256": {
+        "t1c": "baa796d6a5df2ed02a1e3a6df1644c6fcd402c510e1e535d4def008a13616e15",
+        "t1n": "92b380fb7521b15a3ea3aa5d4224b1b4717e220649dc7c5ba1794d753e73e6d5",
+        "t2w": "4bc94241db72f899c112f2370ad08103f679365976cf44a558a155fc856d077b",
+        "t2f": "c3f305d88e071c4a99ae0cac9c6bf797acee5655830778fe6166f69a9d223ea9"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00026-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00026-000.log",
+      "subprocess_wall_seconds": 18.6098642500001,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00026-000/receipt.json",
+      "receipt_sha256": "906f96a7b621badcdfa1b69901c11b69590e870c1e3b2bffa3434835bdeed6ea",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00026-000/prediction.nii.gz",
+      "prediction_sha256": "6fbb602bf1d718bc14a4080420f5df224966be2351afa1be2da588bb96360d50",
+      "timings": {
+        "inference_seconds": 15.135079291998409,
+        "total_seconds": 15.930745874997228,
+        "peak_rss_bytes": 909262848
+      },
+      "label_counts": {
+        "0": 8851086,
+        "1": 4292,
+        "2": 58159,
+        "4": 14463
+      },
+      "ended_at_utc": "2026-12-21T18:22:40.053696+00:00"
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "status": "completed",
+      "started_at_utc": "2026-12-21T18:22:40.054496+00:00",
+      "input_sha256": {
+        "t1c": "abde70dd4b30f3bbc18afa2d09c83d6558983a9f066cff250f5ad18911c95611",
+        "t1n": "978052d8d7cf743a447c3daade0e5771ea094aa875960d07c4291f384b656084",
+        "t2w": "1256142b6f1add98cc5646def25def8072e07f3df4fe5edd9ea3f300518995d9",
+        "t2f": "ef07e78e490aee7332bd29a9f87a6cfd08100bf18da57cfcce49740b8301c536"
+      },
+      "command": [
+        "work/brats-b5/runtime/.venv/bin/python",
+        "work/brats-b5/runtime/infer_case.py",
+        "BraTS-SSA-00028-000",
+        "--backend",
+        "mps"
+      ],
+      "log_path": "work/brats-b5/runtime-parity/b5-BraTS-SSA-00028-000.log",
+      "subprocess_wall_seconds": 18.45283916599874,
+      "exit_code": 0,
+      "fallback_warning_observed": true,
+      "receipt_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00028-000/receipt.json",
+      "receipt_sha256": "e34e4025347b52f74f86ae8b6c156ef53e33462317cd6b649b93e546a296d39c",
+      "prediction_path": "work/brats-b5/runtime/mps-predictions/BraTS-SSA-00028-000/prediction.nii.gz",
+      "prediction_sha256": "b1d858ad6575b42e18168fcf3a9329c4394cdf78c8728bfc1d4cf0f05fb38c5c",
+      "timings": {
+        "inference_seconds": 15.149897999988752,
+        "total_seconds": 15.94649370899424,
+        "peak_rss_bytes": 925696000
+      },
+      "label_counts": {
+        "0": 8780534,
+        "1": 11261,
+        "2": 124030,
+        "4": 12175
+      },
+      "ended_at_utc": "2026-12-21T18:22:58.520389+00:00"
+    }
+  ],
+  "ended_at_utc": "2026-12-21T18:22:58.521084+00:00"
+}

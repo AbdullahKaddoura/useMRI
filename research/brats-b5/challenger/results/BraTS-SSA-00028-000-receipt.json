@@ -1,0 +1,265 @@
+{
+  "case_id": "BraTS-SSA-00028-000",
+  "completed_at": "2026-12-22T00:01:33.805296+00:00",
+  "intended_use": "research and education",
+  "model": {
+    "id": "MIC-DKFZ/nnUNet_brats2021",
+    "version": "nnUNetTrainer__nnUNetPlans__3d_fullres/fold_all",
+    "commit": "e150ffeed959ee95adcd8890ad3008227a5acb37",
+    "model_sha256": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a",
+    "artifact_sha256": {
+      "dataset.json": "b6d3b1d004dd246e3cd2ca9531c901e570ccb2035af93583bf604fe69e109c80",
+      "plans.json": "2ffb96aaf4a1f192554a4dcc474057b37fb00981d9b320fd8b1688e8d5e42836",
+      "fold_all/checkpoint_final.safetensors": "229f0ad553624dfbcdb22517e79a9c1fccc6d40bc71335a8fe8add457985854a"
+    },
+    "weights_license": "CC-BY-NC-4.0"
+  },
+  "runtime": {
+    "backend": "mps",
+    "python": "3.13.18",
+    "os": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "nnunetv2": "2.9.0",
+      "torch": "2.13.0",
+      "numpy": "2.5.5",
+      "nibabel": "5.5.0",
+      "safetensors": "0.8.0",
+      "SimpleITK": "2.6.0"
+    },
+    "torch_threads": 8,
+    "torch_interop_threads": 1,
+    "script_sha256": "fa1b02f9173bd7e66554d5524061490b228f409d3e32580727f01879902551fe",
+    "runtime_lock_sha256": "f2f6aefeb2de174cd88f4fe5d82218d8ccf583793da1cbc2a62093e318989255",
+    "mps_fallback_env": "1"
+  },
+  "settings": {
+    "channel_order": [
+      "t1n",
+      "t1c",
+      "t2w",
+      "t2f"
+    ],
+    "fold": "all",
+    "tile_step_size": 0.5,
+    "patch_shape": [
+      128,
+      128,
+      128
+    ],
+    "use_gaussian": true,
+    "test_time_mirroring": false,
+    "accumulation_device": "cpu",
+    "preprocessing": "official nnU-Net DefaultPreprocessor; 1mm; per-channel masked z-score",
+    "raw_labels": {
+      "0": "background",
+      "1": "whole-only/edema",
+      "2": "nonenhancing core",
+      "3": "enhancing"
+    },
+    "normalized_label_map": {
+      "0": 0,
+      "1": 2,
+      "2": 1,
+      "3": 4
+    }
+  },
+  "inputs": [
+    {
+      "channel": "t1n",
+      "file": "BraTS-SSA-00028-000-t1n.nii.gz",
+      "sha256": "978052d8d7cf743a447c3daade0e5771ea094aa875960d07c4291f384b656084",
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t1c",
+      "file": "BraTS-SSA-00028-000-t1c.nii.gz",
+      "sha256": "abde70dd4b30f3bbc18afa2d09c83d6558983a9f066cff250f5ad18911c95611",
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t2w",
+      "file": "BraTS-SSA-00028-000-t2w.nii.gz",
+      "sha256": "1256142b6f1add98cc5646def25def8072e07f3df4fe5edd9ea3f300518995d9",
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t2f",
+      "file": "BraTS-SSA-00028-000-t2f.nii.gz",
+      "sha256": "ef07e78e490aee7332bd29a9f87a6cfd08100bf18da57cfcce49740b8301c536",
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "orientation": "RAS"
+    }
+  ],
+  "output": {
+    "file": "prediction.nii.gz",
+    "sha256": "5982f00d76492699c0a2804ffd653cb56d10f475acaa41bbb7dc8c9f653e277e",
+    "shape": [
+      240,
+      240,
+      155
+    ],
+    "affine": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        239.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dtype": "uint8",
+    "label_counts": {
+      "0": 8758053,
+      "1": 72069,
+      "2": 78542,
+      "4": 19336
+    },
+    "raw_file": "raw_prediction.nii.gz",
+    "raw_sha256": "53c5c5066d13150fc609025801430bc29d894eac684794e1ec88d650380723cf"
+  },
+  "timings": {
+    "inference_seconds": 17.03024545899825,
+    "total_seconds": 19.590639708010713,
+    "peak_rss_bytes": 1322041344
+  }
+}

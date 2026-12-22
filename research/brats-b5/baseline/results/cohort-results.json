@@ -1,0 +1,860 @@
+{
+  "model": "monai",
+  "dataset": "BraTS-Africa (2023 SSA training-data public processed mirror)",
+  "dataset_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "selection_rule": "First eight lexicographically ordered distinct eligible case directories after excluding the three frozen B4 subjects (00002, 00007, 00008); eligibility solely requires all four MRI sequences plus segmentation and provider SHA-256 metadata. Prespecified before any B5 inference or annotation inspection.",
+  "selected": 8,
+  "scored": 8,
+  "settings": {
+    "channel_order": [
+      "t1c",
+      "t1n",
+      "t2w",
+      "t2f"
+    ],
+    "preprocessing": "Official LoadImaged and NormalizeIntensityd(nonzero=True,channel_wise=True)",
+    "roi_size": [
+      128,
+      128,
+      96
+    ],
+    "sw_batch_size": 1,
+    "overlap": 0.5,
+    "blending": "constant",
+    "padding": "constant zero",
+    "dataloader_workers": 0,
+    "eval_mode": true,
+    "threshold": 0.5,
+    "threshold_operator": ">=",
+    "postprocessing": "Official sigmoid, threshold, ET priority 4, TC priority 1, WT priority 2, else 0",
+    "spatial_output": "Original T1c grid; no spatial preprocessing transform to invert",
+    "changes_from_bundle_defaults": [
+      "CPU or explicit MPS float32 device; AMP disabled",
+      "128x128x96 sliding ROI instead of 240x240x160",
+      "Direct single-case invocation, no dataloader workers or shuffle",
+      "NIfTI writer preserves T1c shape and affine; exact equivalent spatial mapping"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.5252350355089618,
+          "hd95_mm": 8.12403840463596,
+          "reference_voxel_count": 52435,
+          "prediction_voxel_count": 21490,
+          "reference_volume_ml": 52.435,
+          "prediction_volume_ml": 21.49,
+          "volume_error_ml": -30.945,
+          "absolute_volume_error_ml": 30.945,
+          "relative_volume_error_percent": -59.01592447792505
+        },
+        "TC": {
+          "dice": 0.864629646030762,
+          "hd95_mm": 5.385164807134504,
+          "reference_voxel_count": 93681,
+          "prediction_voxel_count": 75684,
+          "reference_volume_ml": 93.681,
+          "prediction_volume_ml": 75.684,
+          "volume_error_ml": -17.997,
+          "absolute_volume_error_ml": 17.997,
+          "relative_volume_error_percent": -19.21093925128895
+        },
+        "WT": {
+          "dice": 0.9274357587929347,
+          "hd95_mm": 3.605551275463989,
+          "reference_voxel_count": 163613,
+          "prediction_voxel_count": 147091,
+          "reference_volume_ml": 163.613,
+          "prediction_volume_ml": 147.091,
+          "volume_error_ml": -16.522,
+          "absolute_volume_error_ml": 16.522,
+          "relative_volume_error_percent": -10.098219579128799
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.223363124998286,
+        "total_seconds": 16.33286454199697,
+        "peak_rss_bytes": 882081792
+      },
+      "prediction_sha256": "c9a92af45a5078d3c6e5f787f4dc9261af525fb1f97c921c7a875354d024c7e5",
+      "reference_sha256": "e9fb787e177bd8a845cde3da0d501484b02e6ed01ce98c85005294810d82625b"
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.5331135210324309,
+          "hd95_mm": 11.40175425099138,
+          "reference_voxel_count": 28357,
+          "prediction_voxel_count": 10464,
+          "reference_volume_ml": 28.357,
+          "prediction_volume_ml": 10.464,
+          "volume_error_ml": -17.893,
+          "absolute_volume_error_ml": 17.893,
+          "relative_volume_error_percent": -63.099058433543746
+        },
+        "TC": {
+          "dice": 0.8083012201395832,
+          "hd95_mm": 9.0,
+          "reference_voxel_count": 57164,
+          "prediction_voxel_count": 45857,
+          "reference_volume_ml": 57.164,
+          "prediction_volume_ml": 45.857,
+          "volume_error_ml": -11.307,
+          "absolute_volume_error_ml": 11.307,
+          "relative_volume_error_percent": -19.779931425372613
+        },
+        "WT": {
+          "dice": 0.9238785506430598,
+          "hd95_mm": 3.3166247903554,
+          "reference_voxel_count": 207545,
+          "prediction_voxel_count": 179744,
+          "reference_volume_ml": 207.545,
+          "prediction_volume_ml": 179.744,
+          "volume_error_ml": -27.801,
+          "absolute_volume_error_ml": 27.801,
+          "relative_volume_error_percent": -13.395167313112818
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.18334491699352,
+        "total_seconds": 16.047606874999474,
+        "peak_rss_bytes": 911474688
+      },
+      "prediction_sha256": "a86c17bb1ef4421c9b2eaa5c7beab7da5a362ef8be2ecf51658842491916a5e9",
+      "reference_sha256": "e5c75533bd3fd931e1b00b2cd201e55b800802bfa885fc29d21f790149065243"
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.7399184847758331,
+          "hd95_mm": 3.7416573867739413,
+          "reference_voxel_count": 26273,
+          "prediction_voxel_count": 15437,
+          "reference_volume_ml": 26.273,
+          "prediction_volume_ml": 15.437,
+          "volume_error_ml": -10.836,
+          "absolute_volume_error_ml": 10.836,
+          "relative_volume_error_percent": -41.243862520458265
+        },
+        "TC": {
+          "dice": 0.9325902492386837,
+          "hd95_mm": 2.23606797749979,
+          "reference_voxel_count": 35568,
+          "prediction_voxel_count": 32078,
+          "reference_volume_ml": 35.568,
+          "prediction_volume_ml": 32.078,
+          "volume_error_ml": -3.49,
+          "absolute_volume_error_ml": 3.49,
+          "relative_volume_error_percent": -9.812190733243364
+        },
+        "WT": {
+          "dice": 0.9241724155222683,
+          "hd95_mm": 2.8284271247461903,
+          "reference_voxel_count": 149888,
+          "prediction_voxel_count": 129298,
+          "reference_volume_ml": 149.888,
+          "prediction_volume_ml": 129.298,
+          "volume_error_ml": -20.59,
+          "absolute_volume_error_ml": 20.59,
+          "relative_volume_error_percent": -13.736923569598634
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.199972791990149,
+        "total_seconds": 15.990758042011294,
+        "peak_rss_bytes": 938393600
+      },
+      "prediction_sha256": "d92426c8c4c4dcdedc14349d0641eefad5bcc6bc561614a4d3463853553087e8",
+      "reference_sha256": "63abacb58fc8c4f36254ac873b56afc1d56f341233a5340ff55a160abfa5f20b"
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.792964244521338,
+          "hd95_mm": 3.0,
+          "reference_voxel_count": 7945,
+          "prediction_voxel_count": 5927,
+          "reference_volume_ml": 7.945,
+          "prediction_volume_ml": 5.927,
+          "volume_error_ml": -2.018,
+          "absolute_volume_error_ml": 2.018,
+          "relative_volume_error_percent": -25.399622404027692
+        },
+        "TC": {
+          "dice": 0.9053831300334385,
+          "hd95_mm": 2.449489742783178,
+          "reference_voxel_count": 10644,
+          "prediction_voxel_count": 10589,
+          "reference_volume_ml": 10.644,
+          "prediction_volume_ml": 10.589,
+          "volume_error_ml": -0.055,
+          "absolute_volume_error_ml": 0.055,
+          "relative_volume_error_percent": -0.5167230364524614
+        },
+        "WT": {
+          "dice": 0.898943875988831,
+          "hd95_mm": 3.605551275463989,
+          "reference_voxel_count": 120281,
+          "prediction_voxel_count": 98538,
+          "reference_volume_ml": 120.281,
+          "prediction_volume_ml": 98.538,
+          "volume_error_ml": -21.743,
+          "absolute_volume_error_ml": 21.743,
+          "relative_volume_error_percent": -18.076836740632352
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.124029416998383,
+        "total_seconds": 15.975214790989412,
+        "peak_rss_bytes": 920420352
+      },
+      "prediction_sha256": "98dc6feb41a2027647c6dee29220a69d07093199fbdff4321faa11100182fced",
+      "reference_sha256": "4d329a3643cb87ff10b97a46f75a9e3e200ac27cba9ce02de1c810a5af4bf1dd"
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.23617487795127742,
+          "hd95_mm": 29.038766234603937,
+          "reference_voxel_count": 72784,
+          "prediction_voxel_count": 9765,
+          "reference_volume_ml": 72.784,
+          "prediction_volume_ml": 9.765,
+          "volume_error_ml": -63.019,
+          "absolute_volume_error_ml": 63.019,
+          "relative_volume_error_percent": -86.58358979995603
+        },
+        "TC": {
+          "dice": 0.35175360306756576,
+          "hd95_mm": 24.839484696748443,
+          "reference_voxel_count": 194716,
+          "prediction_voxel_count": 47300,
+          "reference_volume_ml": 194.716,
+          "prediction_volume_ml": 47.3,
+          "volume_error_ml": -147.416,
+          "absolute_volume_error_ml": 147.416,
+          "relative_volume_error_percent": -75.70821093284579
+        },
+        "WT": {
+          "dice": 0.6758377140862186,
+          "hd95_mm": 15.132745950421556,
+          "reference_voxel_count": 394409,
+          "prediction_voxel_count": 201379,
+          "reference_volume_ml": 394.409,
+          "prediction_volume_ml": 201.379,
+          "volume_error_ml": -193.03,
+          "absolute_volume_error_ml": 193.03,
+          "relative_volume_error_percent": -48.94158094769643
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.142481417002273,
+        "total_seconds": 15.9463075419917,
+        "peak_rss_bytes": 964608000
+      },
+      "prediction_sha256": "831699c0fe83538a5bbd4c65c044a121e8875cb4ea31c2b61a98bf28c85886a7",
+      "reference_sha256": "b87a1906425ab5cddd3194e691cdeb4db7197103b760fecee58ede9688656c59"
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.5052891853358458,
+          "hd95_mm": 18.601075237738275,
+          "reference_voxel_count": 74942,
+          "prediction_voxel_count": 25357,
+          "reference_volume_ml": 74.942,
+          "prediction_volume_ml": 25.357,
+          "volume_error_ml": -49.585,
+          "absolute_volume_error_ml": 49.585,
+          "relative_volume_error_percent": -66.16450054708974
+        },
+        "TC": {
+          "dice": 0.562912385022063,
+          "hd95_mm": 17.4928556845359,
+          "reference_voxel_count": 189921,
+          "prediction_voxel_count": 75456,
+          "reference_volume_ml": 189.921,
+          "prediction_volume_ml": 75.456,
+          "volume_error_ml": -114.465,
+          "absolute_volume_error_ml": 114.465,
+          "relative_volume_error_percent": -60.26979638902491
+        },
+        "WT": {
+          "dice": 0.8774681582685627,
+          "hd95_mm": 8.246211251235321,
+          "reference_voxel_count": 255772,
+          "prediction_voxel_count": 201097,
+          "reference_volume_ml": 255.772,
+          "prediction_volume_ml": 201.097,
+          "volume_error_ml": -54.675,
+          "absolute_volume_error_ml": 54.675,
+          "relative_volume_error_percent": -21.376460284941277
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.143261457997141,
+        "total_seconds": 16.018914125001174,
+        "peak_rss_bytes": 922255360
+      },
+      "prediction_sha256": "0b231f851d8f8d1a7c470ce0d7a38dcf2fc912f7eea74c34c963a87205e778a6",
+      "reference_sha256": "2765dace86d218c64826996faf8af31102b4d774e7cfc6a5f73091127f01dbbd"
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.8104822050404297,
+          "hd95_mm": 3.1622776601683795,
+          "reference_voxel_count": 19423,
+          "prediction_voxel_count": 14463,
+          "reference_volume_ml": 19.423,
+          "prediction_volume_ml": 14.463,
+          "volume_error_ml": -4.96,
+          "absolute_volume_error_ml": 4.96,
+          "relative_volume_error_percent": -25.5367347989497
+        },
+        "TC": {
+          "dice": 0.8902907295666483,
+          "hd95_mm": 3.605551275463989,
+          "reference_voxel_count": 21351,
+          "prediction_voxel_count": 18755,
+          "reference_volume_ml": 21.351,
+          "prediction_volume_ml": 18.755,
+          "volume_error_ml": -2.596,
+          "absolute_volume_error_ml": 2.596,
+          "relative_volume_error_percent": -12.158681092220505
+        },
+        "WT": {
+          "dice": 0.7516782528269237,
+          "hd95_mm": 14.45683229480096,
+          "reference_voxel_count": 124188,
+          "prediction_voxel_count": 76914,
+          "reference_volume_ml": 124.188,
+          "prediction_volume_ml": 76.914,
+          "volume_error_ml": -47.274,
+          "absolute_volume_error_ml": 47.274,
+          "relative_volume_error_percent": -38.066479853125905
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.135079291998409,
+        "total_seconds": 15.930745874997228,
+        "peak_rss_bytes": 909262848
+      },
+      "prediction_sha256": "6fbb602bf1d718bc14a4080420f5df224966be2351afa1be2da588bb96360d50",
+      "reference_sha256": "96eec2c034620ec8d6b4bae4739435cebad98818b41f3a94a70d95fcbf40d3b1"
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "status": "scored",
+      "regions": {
+        "ET": {
+          "dice": 0.5822591060196589,
+          "hd95_mm": 21.434781672382925,
+          "reference_voxel_count": 29638,
+          "prediction_voxel_count": 12175,
+          "reference_volume_ml": 29.638,
+          "prediction_volume_ml": 12.175,
+          "volume_error_ml": -17.463,
+          "absolute_volume_error_ml": 17.463,
+          "relative_volume_error_percent": -58.92097982319994
+        },
+        "TC": {
+          "dice": 0.3038741784159405,
+          "hd95_mm": 22.045407685048602,
+          "reference_voxel_count": 130687,
+          "prediction_voxel_count": 23436,
+          "reference_volume_ml": 130.687,
+          "prediction_volume_ml": 23.436,
+          "volume_error_ml": -107.251,
+          "absolute_volume_error_ml": 107.251,
+          "relative_volume_error_percent": -82.06707629680075
+        },
+        "WT": {
+          "dice": 0.9193489734030275,
+          "hd95_mm": 4.0,
+          "reference_voxel_count": 168773,
+          "prediction_voxel_count": 147466,
+          "reference_volume_ml": 168.773,
+          "prediction_volume_ml": 147.466,
+          "volume_error_ml": -21.307,
+          "absolute_volume_error_ml": 21.307,
+          "relative_volume_error_percent": -12.624649677377306
+        }
+      },
+      "model": {
+        "id": "MONAI/brats_mri_segmentation",
+        "version": "0.5.5",
+        "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+        "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+        "architecture": {
+          "_target_": "SegResNet",
+          "blocks_down": [
+            1,
+            2,
+            2,
+            4
+          ],
+          "blocks_up": [
+            1,
+            1,
+            1
+          ],
+          "init_filters": 16,
+          "in_channels": 4,
+          "out_channels": 3,
+          "dropout_prob": 0.2
+        },
+        "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+        "license": "Apache-2.0"
+      },
+      "runtime": {
+        "python": "3.11.18",
+        "os": "macOS-26.7.1-arm64-arm-64bit",
+        "machine": "arm64",
+        "backend": "mps",
+        "dtype": "float32",
+        "mixed_precision": false,
+        "torch_threads": 8,
+        "torch_interop_threads": 1,
+        "packages": {
+          "torch": "2.4.0",
+          "monai": "1.4.0",
+          "numpy": "1.24.4",
+          "nibabel": "5.2.1"
+        },
+        "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+        "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+      },
+      "timings": {
+        "inference_seconds": 15.149897999988752,
+        "total_seconds": 15.94649370899424,
+        "peak_rss_bytes": 925696000
+      },
+      "prediction_sha256": "b1d858ad6575b42e18168fcf3a9329c4394cdf78c8728bfc1d4cf0f05fb38c5c",
+      "reference_sha256": "540b99136149543c036136c389beedb486db42ec46efc7a4627dbd98a0f8f2af"
+    }
+  ],
+  "summary": {
+    "WT": {
+      "dice": {
+        "n": 8,
+        "mean": 0.8623454624414782,
+        "median": 0.9091464246959292,
+        "min": 0.6758377140862186,
+        "max": 0.9274357587929347
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 6.898992995310926,
+        "median": 3.802775637731995,
+        "min": 2.8284271247461903,
+        "max": 15.132745950421556
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -22.03953974570169,
+        "median": -15.906880155115493,
+        "min": -48.94158094769643,
+        "max": -10.098219579128799
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 50.36775,
+        "median": 24.772,
+        "min": 16.522,
+        "max": 193.03
+      }
+    },
+    "TC": {
+      "dice": {
+        "n": 8,
+        "mean": 0.7024668926893356,
+        "median": 0.8364654330851726,
+        "min": 0.3038741784159405,
+        "max": 0.9325902492386837
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 10.881752733651801,
+        "median": 7.192582403567252,
+        "min": 2.23606797749979,
+        "max": 24.839484696748443
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -34.94044364465617,
+        "median": -19.49543533833078,
+        "min": -82.06707629680075,
+        "max": -0.5167230364524614
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 50.572125,
+        "median": 14.652000000000001,
+        "min": 0.055,
+        "max": 147.416
+      }
+    },
+    "ET": {
+      "dice": {
+        "n": 8,
+        "mean": 0.590679582523222,
+        "median": 0.5576863135260449,
+        "min": 0.23617487795127742,
+        "max": 0.8104822050404297
+      },
+      "hd95_mm": {
+        "n": 8,
+        "mean": 12.31304385591185,
+        "median": 9.762896327813671,
+        "min": 3.0,
+        "max": 29.038766234603937
+      },
+      "relative_volume_error_percent": {
+        "n": 8,
+        "mean": -53.24553410064377,
+        "median": -58.9684521505625,
+        "min": -86.58358979995603,
+        "max": -25.399622404027692
+      },
+      "absolute_volume_error_ml": {
+        "n": 8,
+        "mean": 24.589875,
+        "median": 17.678,
+        "min": 2.018,
+        "max": 63.019
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "repo": "MONAI/brats_mri_segmentation",
+  "version": "0.5.5",
+  "revision": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+  "model_url": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+  "license": "Apache-2.0",
+  "training_data_attribution_file": "docs/data_license.txt",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/LICENSE",
+      "provider_size_bytes": 11357,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    },
+    {
+      "path": "configs/inference.json",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/configs/inference.json",
+      "provider_size_bytes": 4257,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "a6d5f8878616ce469f3d885a5fb3a0dc2581ce8e",
+      "sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+      "size_bytes": 4257
+    },
+    {
+      "path": "configs/metadata.json",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/configs/metadata.json",
+      "provider_size_bytes": 4696,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "f181a384d9e35f80985b50a141c6036d59339a35",
+      "sha256": "2fdb484beda353e9271a9e0d33e74e21b1c76f9c0321e684770d1847e03b51f1",
+      "size_bytes": 4696
+    },
+    {
+      "path": "configs/logging.conf",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/configs/logging.conf",
+      "provider_size_bytes": 322,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "91c1a21c16a361005c09fcb985bc059383830bbc",
+      "sha256": "f6e88ab39700a754dc09ae95be68d9fa2663611f0e5437b99c6d4afee4e81a0d",
+      "size_bytes": 322
+    },
+    {
+      "path": "docs/README.md",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/docs/README.md",
+      "provider_size_bytes": 9224,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "ac9c887599e3875e5c3bc00876b562ec53a5438f",
+      "sha256": "6f678f1506b9f2d911a2e967a6c215dff0e42ad9f5c4b40394b5d29a760edbe2",
+      "size_bytes": 9224
+    },
+    {
+      "path": "docs/data_license.txt",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/docs/data_license.txt",
+      "provider_size_bytes": 2441,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "d3d7e2276ca6e473c6f81abb44cec60183d72a14",
+      "sha256": "a0270a84a9009b2a6a3e281e1767bc33bb78167d6c7af7329d95b27a8aca7485",
+      "size_bytes": 2441
+    },
+    {
+      "path": "models/model.pt",
+      "url": "https://huggingface.co/MONAI/brats_mri_segmentation/resolve/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4/models/model.pt",
+      "provider_size_bytes": 18840620,
+      "verification_status": "verified",
+      "provider_git_blob_sha1": "653098a0eef8f410cdbdff25c373269b82e5cc01",
+      "provider_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+      "sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+      "size_bytes": 18840620
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "BraTS-SSA-00011-000",
+  "receipt_readback": true,
+  "canonical_hash_verified": true,
+  "raw_hash_verified": true,
+  "identical_b5_mask_voxels": true,
+  "identical_b5_metrics": true,
+  "inference_seconds": 17.313646875001723,
+  "regions": {
+    "ET": {
+      "dice": 0.8071487603305785,
+      "hd95_mm": 3.1622776601683795,
+      "reference_voxel_count": 28357,
+      "prediction_voxel_count": 20043,
+      "reference_volume_ml": 28.357,
+      "prediction_volume_ml": 20.043,
+      "volume_error_ml": -8.314,
+      "absolute_volume_error_ml": 8.314,
+      "relative_volume_error_percent": -29.319039390626653
+    },
+    "TC": {
+      "dice": 0.945922229869236,
+      "hd95_mm": 2.23606797749979,
+      "reference_voxel_count": 57164,
+      "prediction_voxel_count": 59076,
+      "reference_volume_ml": 57.164,
+      "prediction_volume_ml": 59.076,
+      "volume_error_ml": 1.912,
+      "absolute_volume_error_ml": 1.912,
+      "relative_volume_error_percent": 3.3447624378979777
+    },
+    "WT": {
+      "dice": 0.978873941933145,
+      "hd95_mm": 1.4142135623730951,
+      "reference_voxel_count": 207545,
+      "prediction_voxel_count": 203464,
+      "reference_volume_ml": 207.545,
+      "prediction_volume_ml": 203.464,
+      "volume_error_ml": -4.081,
+      "absolute_volume_error_ml": 4.081,
+      "relative_volume_error_percent": -1.9663205569876412
+    }
+  }
+}

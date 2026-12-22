@@ -1,0 +1,628 @@
+{
+  "selected": 8,
+  "pairs_scored": 8,
+  "dataset_revision": "76608935145af0fb74a74b68f041471aa494f0f6",
+  "regions": {
+    "WT": {
+      "dice": {
+        "n_pairs": 8,
+        "baseline_mean": 0.8623454624414782,
+        "challenger_mean": 0.9571187127786854,
+        "mean_delta": 0.09477325033720714,
+        "median_delta": 0.05297536014301296,
+        "challenger_wins": 8,
+        "baseline_wins": 0,
+        "ties": 0
+      },
+      "hd95_mm": {
+        "n_pairs": 8,
+        "baseline_mean": 6.898992995310926,
+        "challenger_mean": 2.276769304708338,
+        "mean_delta": -4.622223690602588,
+        "median_delta": -1.8331716252412575
+      },
+      "relative_volume_error_percent": {
+        "n_pairs": 8,
+        "baseline_mean": -22.03953974570169,
+        "challenger_mean": -4.591138803501978,
+        "mean_delta": 17.44840094219971,
+        "median_delta": 12.374552664145078
+      },
+      "absolute_volume_error_ml": {
+        "n_pairs": 8,
+        "baseline_mean": 50.36775,
+        "challenger_mean": 8.206875,
+        "mean_delta": -42.160875,
+        "median_delta": -21.926499999999997
+      }
+    },
+    "TC": {
+      "dice": {
+        "n_pairs": 8,
+        "baseline_mean": 0.7024668926893356,
+        "challenger_mean": 0.9192112713665285,
+        "mean_delta": 0.21674437867719287,
+        "median_delta": 0.11331586569208202,
+        "challenger_wins": 8,
+        "baseline_wins": 0,
+        "ties": 0
+      },
+      "hd95_mm": {
+        "n_pairs": 8,
+        "baseline_mean": 10.881752733651801,
+        "challenger_mean": 3.443469978796015,
+        "mean_delta": -7.438282754855786,
+        "median_delta": -4.9565144260674625
+      },
+      "relative_volume_error_percent": {
+        "n_pairs": 8,
+        "baseline_mean": -34.94044364465617,
+        "challenger_mean": -6.265372389346981,
+        "mean_delta": 28.675071255309188,
+        "median_delta": 22.83677824641631
+      },
+      "absolute_volume_error_ml": {
+        "n_pairs": 8,
+        "baseline_mean": 50.572125,
+        "challenger_mean": 9.49225,
+        "mean_delta": -41.079875,
+        "median_delta": -12.1325
+      }
+    },
+    "ET": {
+      "dice": {
+        "n_pairs": 8,
+        "baseline_mean": 0.590679582523222,
+        "challenger_mean": 0.7959551066672371,
+        "mean_delta": 0.20527552414401518,
+        "median_delta": 0.23268514263875428,
+        "challenger_wins": 8,
+        "baseline_wins": 0,
+        "ties": 0
+      },
+      "hd95_mm": {
+        "n_pairs": 8,
+        "baseline_mean": 12.31304385591185,
+        "challenger_mean": 4.312971562345094,
+        "mean_delta": -8.000072293566756,
+        "median_delta": -7.063723508979585
+      },
+      "relative_volume_error_percent": {
+        "n_pairs": 8,
+        "baseline_mean": -53.24553410064377,
+        "challenger_mean": -28.617386213120223,
+        "mean_delta": 24.62814788752355,
+        "median_delta": 26.61418861828161
+      },
+      "absolute_volume_error_ml": {
+        "n_pairs": 8,
+        "baseline_mean": 24.589875,
+        "challenger_mean": 12.20225,
+        "mean_delta": -12.387625,
+        "median_delta": -8.370000000000001
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "BraTS-SSA-00010-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.9274357587929347,
+            "challenger": 0.961807237465252
+          },
+          "hd95_mm": {
+            "baseline": 3.605551275463989,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -10.098219579128799,
+            "challenger": -1.8989933562736456
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 16.522,
+            "challenger": 3.107
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.864629646030762,
+            "challenger": 0.9536403676852732
+          },
+          "hd95_mm": {
+            "baseline": 5.385164807134504,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -19.21093925128895,
+            "challenger": 3.3379233782730755
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 17.997,
+            "challenger": 3.127
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.5252350355089618,
+            "challenger": 0.850494543486757
+          },
+          "hd95_mm": {
+            "baseline": 8.12403840463596,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -59.01592447792505,
+            "challenger": -9.690092495470582
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 30.945,
+            "challenger": 5.081
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.223363124998286,
+        "challenger": 17.88309925000067
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00011-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.9238785506430598,
+            "challenger": 0.978873941933145
+          },
+          "hd95_mm": {
+            "baseline": 3.3166247903554,
+            "challenger": 1.4142135623730951
+          },
+          "relative_volume_error_percent": {
+            "baseline": -13.395167313112818,
+            "challenger": -1.9663205569876412
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 27.801,
+            "challenger": 4.081
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.8083012201395832,
+            "challenger": 0.945922229869236
+          },
+          "hd95_mm": {
+            "baseline": 9.0,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -19.779931425372613,
+            "challenger": 3.3447624378979777
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 11.307,
+            "challenger": 1.912
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.5331135210324309,
+            "challenger": 0.8071487603305785
+          },
+          "hd95_mm": {
+            "baseline": 11.40175425099138,
+            "challenger": 3.1622776601683795
+          },
+          "relative_volume_error_percent": {
+            "baseline": -63.099058433543746,
+            "challenger": -29.319039390626653
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 17.893,
+            "challenger": 8.314
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.18334491699352,
+        "challenger": 17.52876054200169
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00012-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.9241724155222683,
+            "challenger": 0.9695457361634542
+          },
+          "hd95_mm": {
+            "baseline": 2.8284271247461903,
+            "challenger": 1.4142135623730951
+          },
+          "relative_volume_error_percent": {
+            "baseline": -13.736923569598634,
+            "challenger": -5.092469043552519
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 20.59,
+            "challenger": 7.633
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.9325902492386837,
+            "challenger": 0.9469578096816296
+          },
+          "hd95_mm": {
+            "baseline": 2.23606797749979,
+            "challenger": 1.7320508075688772
+          },
+          "relative_volume_error_percent": {
+            "baseline": -9.812190733243364,
+            "challenger": -8.27991452991453
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 3.49,
+            "challenger": 2.945
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.7399184847758331,
+            "challenger": 0.7985915814985024
+          },
+          "hd95_mm": {
+            "baseline": 3.7416573867739413,
+            "challenger": 2.8284271247461903
+          },
+          "relative_volume_error_percent": {
+            "baseline": -41.243862520458265,
+            "challenger": -33.52871769497202
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 10.836,
+            "challenger": 8.809
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.199972791990149,
+        "challenger": 17.637882292008726
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00014-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.898943875988831,
+            "challenger": 0.9498992049847717
+          },
+          "hd95_mm": {
+            "baseline": 3.605551275463989,
+            "challenger": 2.449489742783178
+          },
+          "relative_volume_error_percent": {
+            "baseline": -18.076836740632352,
+            "challenger": -9.464503953242824
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 21.743,
+            "challenger": 11.384
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.9053831300334385,
+            "challenger": 0.9108874988668298
+          },
+          "hd95_mm": {
+            "baseline": 2.449489742783178,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -0.5167230364524614,
+            "challenger": 7.271702367531003
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 0.055,
+            "challenger": 0.774
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.792964244521338,
+            "challenger": 0.8700965076720127
+          },
+          "hd95_mm": {
+            "baseline": 3.0,
+            "challenger": 2.449489742783178
+          },
+          "relative_volume_error_percent": {
+            "baseline": -25.399622404027692,
+            "challenger": -18.716173694147262
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 2.018,
+            "challenger": 1.487
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.124029416998383,
+        "challenger": 17.998695750007755
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00015-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.6758377140862186,
+            "challenger": 0.9603722457632623
+          },
+          "hd95_mm": {
+            "baseline": 15.132745950421556,
+            "challenger": 3.0
+          },
+          "relative_volume_error_percent": {
+            "baseline": -48.94158094769643,
+            "challenger": -4.818348465679029
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 193.03,
+            "challenger": 19.004
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.35175360306756576,
+            "challenger": 0.9213635731484839
+          },
+          "hd95_mm": {
+            "baseline": 24.839484696748443,
+            "challenger": 5.744562646538029
+          },
+          "relative_volume_error_percent": {
+            "baseline": -75.70821093284579,
+            "challenger": -11.667762279422337
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 147.416,
+            "challenger": 22.719
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.23617487795127742,
+            "challenger": 0.586104816546936
+          },
+          "hd95_mm": {
+            "baseline": 29.038766234603937,
+            "challenger": 12.36931687685298
+          },
+          "relative_volume_error_percent": {
+            "baseline": -86.58358979995603,
+            "challenger": -57.516761925697956
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 63.019,
+            "challenger": 41.863
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.142481417002273,
+        "challenger": 17.432096999997157
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00025-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.8774681582685627,
+            "challenger": 0.9705600572864104
+          },
+          "hd95_mm": {
+            "baseline": 8.246211251235321,
+            "challenger": 2.0
+          },
+          "relative_volume_error_percent": {
+            "baseline": -21.376460284941277,
+            "challenger": -1.2593247110707975
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 54.675,
+            "challenger": 3.221
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.562912385022063,
+            "challenger": 0.9372959681180311
+          },
+          "hd95_mm": {
+            "baseline": 17.4928556845359,
+            "challenger": 3.3166247903554
+          },
+          "relative_volume_error_percent": {
+            "baseline": -60.26979638902491,
+            "challenger": -1.2900100568130959
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 114.465,
+            "challenger": 2.45
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.5052891853358458,
+            "challenger": 0.8158351835908589
+          },
+          "hd95_mm": {
+            "baseline": 18.601075237738275,
+            "challenger": 4.123105625617661
+          },
+          "relative_volume_error_percent": {
+            "baseline": -66.16450054708974,
+            "challenger": -23.311360785674253
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 49.585,
+            "challenger": 17.47
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.143261457997141,
+        "challenger": 17.038676958996803
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00026-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.7516782528269237,
+            "challenger": 0.9066092757989885
+          },
+          "hd95_mm": {
+            "baseline": 14.45683229480096,
+            "challenger": 3.4641016151377544
+          },
+          "relative_volume_error_percent": {
+            "baseline": -38.066479853125905,
+            "challenger": -12.924759235997037
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 47.274,
+            "challenger": 16.051
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.8902907295666483,
+            "challenger": 0.9154679408600805
+          },
+          "hd95_mm": {
+            "baseline": 3.605551275463989,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -12.158681092220505,
+            "challenger": -12.781602735234884
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 2.596,
+            "challenger": 2.729
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.8104822050404297,
+            "challenger": 0.8657753082132315
+          },
+          "hd95_mm": {
+            "baseline": 3.1622776601683795,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -25.5367347989497,
+            "challenger": -22.097513257478248
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 4.96,
+            "challenger": 4.292
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.135079291998409,
+        "challenger": 17.027466290994198
+      }
+    },
+    {
+      "case_id": "BraTS-SSA-00028-000",
+      "baseline_status": "scored",
+      "challenger_status": "scored",
+      "regions": {
+        "WT": {
+          "dice": {
+            "baseline": 0.9193489734030275,
+            "challenger": 0.9592820028341993
+          },
+          "hd95_mm": {
+            "baseline": 4.0,
+            "challenger": 2.23606797749979
+          },
+          "relative_volume_error_percent": {
+            "baseline": -12.624649677377306,
+            "challenger": 0.6956088947876734
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 21.307,
+            "challenger": 1.174
+          }
+        },
+        "TC": {
+          "dice": {
+            "baseline": 0.3038741784159405,
+            "challenger": 0.8221547827026637
+          },
+          "hd95_mm": {
+            "baseline": 22.045407685048602,
+            "challenger": 7.810249675906654
+          },
+          "relative_volume_error_percent": {
+            "baseline": -82.06707629680075,
+            "challenger": -30.058077697093054
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 107.251,
+            "challenger": 39.282
+          }
+        },
+        "ET": {
+          "dice": {
+            "baseline": 0.5822591060196589,
+            "challenger": 0.7735941519990199
+          },
+          "hd95_mm": {
+            "baseline": 21.434781672382925,
+            "challenger": 5.0990195135927845
+          },
+          "relative_volume_error_percent": {
+            "baseline": -58.92097982319994,
+            "challenger": -34.7594304608948
+          },
+          "absolute_volume_error_ml": {
+            "baseline": 17.463,
+            "challenger": 10.302
+          }
+        }
+      },
+      "inference_seconds": {
+        "baseline": 15.149897999988752,
+        "challenger": 17.03024545899825
+      }
+    }
+  ]
+}

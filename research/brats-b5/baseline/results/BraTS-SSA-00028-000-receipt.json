@@ -1,0 +1,302 @@
+{
+  "case_id": "BraTS-SSA-00028-000",
+  "completed_at": "2026-12-21T18:22:58.054791+00:00",
+  "intended_use": "Research and education",
+  "model": {
+    "id": "MONAI/brats_mri_segmentation",
+    "version": "0.5.5",
+    "commit": "a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+    "model_sha256": "860ccb3f1c21c99d0410ad8a1ac4ef6b8fab60cec0a503b0ba42675741a750ae",
+    "official_config_sha256": "22dead767f9bfcd6e3e7cbf5353ef1641e52f37acd9a20cc346361c1e603cf9e",
+    "architecture": {
+      "_target_": "SegResNet",
+      "blocks_down": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "blocks_up": [
+        1,
+        1,
+        1
+      ],
+      "init_filters": 16,
+      "in_channels": 4,
+      "out_channels": 3,
+      "dropout_prob": 0.2
+    },
+    "source": "https://huggingface.co/MONAI/brats_mri_segmentation/tree/a2fa482971ad70df6077ce5ee4f9ed5ca2ee3dc4",
+    "license": "Apache-2.0"
+  },
+  "runtime": {
+    "python": "3.11.18",
+    "os": "macOS-26.7.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "backend": "mps",
+    "dtype": "float32",
+    "mixed_precision": false,
+    "torch_threads": 8,
+    "torch_interop_threads": 1,
+    "packages": {
+      "torch": "2.4.0",
+      "monai": "1.4.0",
+      "numpy": "1.24.4",
+      "nibabel": "5.2.1"
+    },
+    "environment_lock_sha256": "5379b26c658a4f4321f971e840c4ce1ea0a01013f0eeb81d346c59c0c7bb63f9",
+    "inference_script_sha256": "bf5313394993b9dbb36de21c44b605ecfff15b494b462756b946d4c2f0f37a60"
+  },
+  "settings": {
+    "channel_order": [
+      "t1c",
+      "t1n",
+      "t2w",
+      "t2f"
+    ],
+    "preprocessing": "Official LoadImaged and NormalizeIntensityd(nonzero=True,channel_wise=True)",
+    "roi_size": [
+      128,
+      128,
+      96
+    ],
+    "sw_batch_size": 1,
+    "overlap": 0.5,
+    "blending": "constant",
+    "padding": "constant zero",
+    "dataloader_workers": 0,
+    "eval_mode": true,
+    "threshold": 0.5,
+    "threshold_operator": ">=",
+    "postprocessing": "Official sigmoid, threshold, ET priority 4, TC priority 1, WT priority 2, else 0",
+    "spatial_output": "Original T1c grid; no spatial preprocessing transform to invert",
+    "changes_from_bundle_defaults": [
+      "CPU or explicit MPS float32 device; AMP disabled",
+      "128x128x96 sliding ROI instead of 240x240x160",
+      "Direct single-case invocation, no dataloader workers or shuffle",
+      "NIfTI writer preserves T1c shape and affine; exact equivalent spatial mapping"
+    ]
+  },
+  "inputs": [
+    {
+      "channel": "t1c",
+      "file": "BraTS-SSA-00028-000-t1c.nii.gz",
+      "sha256": "abde70dd4b30f3bbc18afa2d09c83d6558983a9f066cff250f5ad18911c95611",
+      "bytes": 3444492,
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "voxel_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t1n",
+      "file": "BraTS-SSA-00028-000-t1n.nii.gz",
+      "sha256": "978052d8d7cf743a447c3daade0e5771ea094aa875960d07c4291f384b656084",
+      "bytes": 3542210,
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "voxel_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t2w",
+      "file": "BraTS-SSA-00028-000-t2w.nii.gz",
+      "sha256": "1256142b6f1add98cc5646def25def8072e07f3df4fe5edd9ea3f300518995d9",
+      "bytes": 3868960,
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "voxel_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "orientation": "RAS"
+    },
+    {
+      "channel": "t2f",
+      "file": "BraTS-SSA-00028-000-t2f.nii.gz",
+      "sha256": "ef07e78e490aee7332bd29a9f87a6cfd08100bf18da57cfcce49740b8301c536",
+      "bytes": 3824370,
+      "shape": [
+        240,
+        240,
+        155
+      ],
+      "affine": [
+        [
+          1.0,
+          0.0,
+          -0.0,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -0.0,
+          239.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "voxel_spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "orientation": "RAS"
+    }
+  ],
+  "output": {
+    "file": "prediction.nii.gz",
+    "sha256": "b1d858ad6575b42e18168fcf3a9329c4394cdf78c8728bfc1d4cf0f05fb38c5c",
+    "shape": [
+      240,
+      240,
+      155
+    ],
+    "affine": [
+      [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        1.0,
+        -0.0,
+        239.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "dtype": "uint8",
+    "label_counts": {
+      "0": 8780534,
+      "1": 11261,
+      "2": 124030,
+      "4": 12175
+    },
+    "voxel_volume_mm3": 1.0
+  },
+  "timings": {
+    "inference_seconds": 15.149897999988752,
+    "total_seconds": 15.94649370899424,
+    "peak_rss_bytes": 925696000
+  }
+}

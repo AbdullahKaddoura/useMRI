@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mri-research-lab"
+version = "0.1.0"
+description = "Local research MRI segmentation and measurement engine"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "brainchop==1.2.0",
+  "nibabel==5.5.0",
+  "numpy==2.5.5",
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "python-multipart>=0.0.18,<1",
+]
+
+[project.optional-dependencies]
+evaluation = ["scipy==1.18.1"]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1", "scipy==1.18.1"]
+
+[project.scripts]
+mri-lab = "mri_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
